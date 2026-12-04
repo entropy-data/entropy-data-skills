@@ -43,6 +43,7 @@ Each skill is one outcome for one persona: a governance landscape report, a dupl
 |---|---|---|
 | **[Data Discovery and Fitness Check](skills/data-discovery/SKILL.md)** | at the start of a new data product or analysis | A ranked shortlist of data products for your use case with a fitness verdict, the gaps, and how to get access. |
 | **[Test Failure Root Cause Analysis](skills/test-failure-root-cause/SKILL.md)** | when a contract test fails | Ranked root cause hypotheses, blast radius, and a suggested fix. |
+| **[Data Products from Assets](skills/dataproduct-from-assets/SKILL.md)** | after connecting a data platform, or for ungoverned tables | A reviewed plan of which schemas, tables, and Power BI artifacts become which data product, checked with dry runs, and after you confirm, draft data products with data contracts built from the assets' columns. |
 
 ### Core
 
