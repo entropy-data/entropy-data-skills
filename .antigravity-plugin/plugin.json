@@ -1,0 +1,20 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "entropy-data-skills",
+  "displayName": "Entropy Data Skills",
+  "version": "0.3.0",
+  "description": "Ready-made analyses for Entropy Data: governance reports, data product health briefings, contract change reviews, and data discovery. Read-only by default.",
+  "suggestedPrompts": [
+    "Create the governance landscape report for our organization.",
+    "Do we have duplicate data products?",
+    "What breaks if I change this data contract?"
+  ],
+  "author": {
+    "name": "Entropy Data",
+    "url": "https://entropy-data.com"
+  },
+  "homepage": "https://github.com/entropy-data/entropy-data-skills",
+  "repository": "https://github.com/entropy-data/entropy-data-skills",
+  "license": "MIT",
+  "keywords": ["entropy-data", "data-governance", "data-product", "data-contract", "data-mesh", "odcs", "odps"]
+}
