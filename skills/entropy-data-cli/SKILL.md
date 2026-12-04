@@ -63,7 +63,7 @@ Before any write, state which connection you are about to write to when more tha
 
 ### Safety
 
-**Read-only commands** are only: `list`, `get`, `yaml`, `branches changes`, `search query`, `semantics search`, `star-status`, `events poll`, `schemas get`, `organization get`, `connection test`, `connection list`, and `export dir`. **Every other command needs the user's explicit confirmation first**, naming the exact resources (for example the agreement ids). That includes `put`, `delete`, `access request|approve|reject|cancel`, `datacontracts test` (runs queries against the data platform and publishes a result that can notify consumers), `test-results publish`, `lineage submit`, `usage submit`, `branches create|put|merge|rebase|delete`, `gitconnection push|push-pr|pull`, `integrations run`, `star`, `apply dir`, `sync`, and `import zip`. Run `--dry-run` first where it exists. Never pass `--yes` unless the user asked for it.
+**Read-only commands** are only: `list`, `get`, `yaml`, `branches changes`, `search query`, `semantics search`, `star-status`, `events poll`, `schemas get`, `organization get`, `connection test`, `connection list`, and `export dir`. **Every other command needs the user's explicit confirmation first**, naming the exact resources (for example the agreement ids). That includes `put`, `delete`, `access request|approve|reject|cancel`, `datacontracts test` (runs queries against the data platform and publishes a result that can notify consumers), `test-results publish`, `lineage submit`, `usage submit`, `branches create|put|merge|rebase|delete`, `gitconnection push|push-pr|pull`, `integrations run|test|put`, `dataproducts import-from-assets`, `star`, `apply dir`, `sync`, and `import zip`. Run `--dry-run` first where it exists: `dataproducts import-from-assets --dry-run` writes nothing and needs no confirmation. Never pass `--yes` unless the user asked for it.
 
 **Never reveal secrets.** Never run `connection get --show-api-key`, `integrations get` (returns decrypted configuration), or `git-credentials get|list`. Never pass `--api-key` on the command line (it ends up in shell history), and never ask the user to paste an API key into the chat.
 
@@ -136,6 +136,7 @@ If `export dir` is not permitted for the API key, fall back to paged `list` call
 | Access | `access list/get` (read), `access request/approve/reject/cancel` (write) |
 | Governance | `policies`, `classifications`, `definitions`, `certifications`, `tags`, `semantics …` |
 | Organization | `teams`, `organization get`, `organization members`, `sourcesystems`, `settings dataproduct-types get` |
+| Import | `assets list --source --type --query --tag --integration` (find assets), `dataproducts import-from-assets --dry-run` (check), `dataproducts import-from-assets` (write), see the `dataproduct-from-assets` skill |
 | Bulk | `export dir` |
 
 Run `entropy-data <group> --help` for exact options.
