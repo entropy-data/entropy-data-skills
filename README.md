@@ -1,6 +1,6 @@
 # Entropy Data Skills
 
-Ready-made analyses for [Entropy Data](https://entropy-data.com) that run in your coding agent (Claude Code, Codex, GitHub Copilot CLI, or any agent that supports [Agent Skills](https://agentskills.io)).
+Ready-made analyses for [Entropy Data](https://entropy-data.com) that run in your coding agent (Claude Code, Codex, GitHub Copilot CLI, Antigravity CLI, or any agent that supports [Agent Skills](https://agentskills.io)).
 
 Each skill is one outcome for one persona: a governance landscape report, a duplicate data product finder, a health briefing for your data products. The agent collects what it needs from Entropy Data through the [`entropy-data` CLI](https://github.com/entropy-data/entropy-data-cli), analyzes it, and returns ranked findings with evidence. Skills are read-only unless you explicitly ask for an action, and they confirm every write.
 
@@ -75,6 +75,12 @@ copilot plugin marketplace add https://github.com/entropy-data/entropy-data-skil
 copilot plugin install entropy-data-skills@entropy-data-skills
 ```
 
+### Antigravity CLI
+
+```
+agy plugin install https://github.com/entropy-data/entropy-data-skills
+```
+
 ### Update an installed plugin
 
 New skills and fixes arrive as new plugin versions. Refresh the marketplace, then update the plugin.
@@ -97,6 +103,12 @@ GitHub Copilot CLI:
 
 ```
 copilot plugin update entropy-data-skills@entropy-data-skills
+```
+
+Antigravity CLI (installing again replaces the installed version):
+
+```
+agy plugin install https://github.com/entropy-data/entropy-data-skills
 ```
 
 Other agents: `git pull` in your clone of this repository.
