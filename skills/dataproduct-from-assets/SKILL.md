@@ -19,7 +19,7 @@ Follow the `entropy-data-cli` skill, Step 2. Then check that the CLI and the ser
 entropy-data dataproducts import-from-assets --help
 ```
 
-If the command is missing, the CLI is too old: upgrade it (`uv tool upgrade entropy-data`). If a dry run in Step 4 answers 404 for the endpoint, the Entropy Data installation is older than the import API: say so and stop.
+The command came with CLI 0.3.35. If it is missing, upgrade the CLI (`uv tool upgrade entropy-data`). If a dry run in Step 4 answers 404 for the endpoint, the Entropy Data installation is older than the import API: say so and stop.
 
 ## Step 1: Find the assets
 
