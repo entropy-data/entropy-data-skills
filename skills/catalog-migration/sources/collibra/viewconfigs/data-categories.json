@@ -1,0 +1,179 @@
+{
+  "ViewConfig": {
+    "displayStart": 0,
+    "displayLength": 500,
+    "Resources": {
+      "Asset": {
+        "name": "category",
+        "Id": {
+          "name": "categoryId"
+        },
+        "Signifier": {
+          "name": "categoryFullName"
+        },
+        "DisplayName": {
+          "name": "categoryName"
+        },
+        "AssetType": {
+          "name": "categoryType",
+          "Id": {
+            "name": "categoryTypeId"
+          },
+          "Signifier": {
+            "name": "categoryTypeName"
+          }
+        },
+        "Status": {
+          "name": "categoryStatus",
+          "Signifier": {
+            "name": "categoryStatusName"
+          }
+        },
+        "Domain": {
+          "name": "categoryDomain",
+          "Id": {
+            "name": "categoryDomainId"
+          },
+          "Name": {
+            "name": "categoryDomainName"
+          },
+          "Community": {
+            "name": "categoryCommunity",
+            "Id": {
+              "name": "categoryCommunityId"
+            }
+          }
+        },
+        "Tag": {
+          "name": "categoryTag",
+          "Name": {
+            "name": "categoryTagName"
+          }
+        },
+        "Responsibility": {
+          "name": "categoryResp",
+          "User": {
+            "name": "categoryRespUser",
+            "Id": {
+              "name": "categoryRespUserId"
+            },
+            "FirstName": {
+              "name": "categoryRespUserFirstName"
+            },
+            "LastName": {
+              "name": "categoryRespUserLastName"
+            },
+            "EmailAddress": {
+              "name": "categoryRespUserEmail"
+            }
+          },
+          "Group": {
+            "name": "categoryRespGroup",
+            "Id": {
+              "name": "categoryRespGroupId"
+            },
+            "GroupName": {
+              "name": "categoryRespGroupName"
+            }
+          },
+          "Role": {
+            "name": "categoryRespRole",
+            "Signifier": {
+              "name": "categoryRespRoleName"
+            }
+          }
+        },
+        "StringAttribute": [
+          {
+            "name": "categoryDefinition",
+            "labelId": "${attributeType:definition}",
+            "Value": {
+              "name": "categoryDefinitionValue"
+            }
+          },
+          {
+            "name": "categoryDescription",
+            "labelId": "${attributeType:description}",
+            "Value": {
+              "name": "categoryDescriptionValue"
+            }
+          }
+        ],
+        "Relation": [
+          {
+            "name": "categoryGroupsOut",
+            "type": "SOURCE",
+            "typeId": "${relationType:broader}",
+            "TargetAsset": {
+              "name": "categoryGroupsOutAsset",
+              "Id": {
+                "name": "categoryGroupsOutAssetId"
+              },
+              "Signifier": {
+                "name": "categoryGroupsOutAssetFullName"
+              },
+              "DisplayName": {
+                "name": "categoryGroupsOutAssetName"
+              },
+              "AssetType": {
+                "name": "categoryGroupsOutAssetType",
+                "Id": {
+                  "name": "categoryGroupsOutAssetTypeId"
+                },
+                "Signifier": {
+                  "name": "categoryGroupsOutAssetTypeName"
+                }
+              }
+            }
+          },
+          {
+            "name": "categoryGroupsIn",
+            "type": "TARGET",
+            "typeId": "${relationType:broader}",
+            "SourceAsset": {
+              "name": "categoryGroupsInAsset",
+              "Id": {
+                "name": "categoryGroupsInAssetId"
+              },
+              "Signifier": {
+                "name": "categoryGroupsInAssetFullName"
+              },
+              "DisplayName": {
+                "name": "categoryGroupsInAssetName"
+              },
+              "AssetType": {
+                "name": "categoryGroupsInAssetType",
+                "Id": {
+                  "name": "categoryGroupsInAssetTypeId"
+                },
+                "Signifier": {
+                  "name": "categoryGroupsInAssetTypeName"
+                }
+              }
+            }
+          }
+        ],
+        "Filter": {
+          "AND": [
+            {
+              "Field": {
+                "name": "categoryTypeId",
+                "operator": "IN",
+                "values": "${assetTypes:dataCategory}",
+                "descendants": true
+              }
+            }
+          ]
+        },
+        "Order": [
+          {
+            "Field": {
+              "name": "categoryId",
+              "order": "ASC"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

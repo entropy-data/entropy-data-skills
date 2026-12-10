@@ -1,0 +1,73 @@
+{
+  "ViewConfig": {
+    "displayStart": 0,
+    "displayLength": 1000,
+    "Resources": {
+      "Domain": {
+        "name": "domain",
+        "Id": {
+          "name": "domainId"
+        },
+        "Name": {
+          "name": "domainName"
+        },
+        "Description": {
+          "name": "domainDescription"
+        },
+        "DomainType": {
+          "name": "domainDomainType",
+          "Signifier": {
+            "name": "domainDomainTypeName"
+          }
+        },
+        "Community": {
+          "name": "domainCommunity",
+          "Id": {
+            "name": "domainCommunityId"
+          }
+        },
+        "Responsibility": {
+          "name": "domainResp",
+          "User": {
+            "name": "domainRespUser",
+            "Id": {
+              "name": "domainRespUserId"
+            },
+            "FirstName": {
+              "name": "domainRespUserFirstName"
+            },
+            "LastName": {
+              "name": "domainRespUserLastName"
+            },
+            "EmailAddress": {
+              "name": "domainRespUserEmail"
+            }
+          },
+          "Group": {
+            "name": "domainRespGroup",
+            "Id": {
+              "name": "domainRespGroupId"
+            },
+            "GroupName": {
+              "name": "domainRespGroupName"
+            }
+          },
+          "Role": {
+            "name": "domainRespRole",
+            "Signifier": {
+              "name": "domainRespRoleName"
+            }
+          }
+        },
+        "Order": [
+          {
+            "Field": {
+              "name": "domainId",
+              "order": "ASC"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

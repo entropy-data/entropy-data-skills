@@ -1,0 +1,259 @@
+{
+  "ViewConfig": {
+    "displayStart": 0,
+    "displayLength": 500,
+    "Resources": {
+      "Asset": {
+        "name": "policy",
+        "Id": {
+          "name": "policyId"
+        },
+        "Signifier": {
+          "name": "policyFullName"
+        },
+        "DisplayName": {
+          "name": "policyName"
+        },
+        "AssetType": {
+          "name": "policyType",
+          "Id": {
+            "name": "policyTypeId"
+          },
+          "Signifier": {
+            "name": "policyTypeName"
+          }
+        },
+        "Status": {
+          "name": "policyStatus",
+          "Signifier": {
+            "name": "policyStatusName"
+          }
+        },
+        "Domain": {
+          "name": "policyDomain",
+          "Id": {
+            "name": "policyDomainId"
+          },
+          "Name": {
+            "name": "policyDomainName"
+          },
+          "Community": {
+            "name": "policyCommunity",
+            "Id": {
+              "name": "policyCommunityId"
+            }
+          }
+        },
+        "Tag": {
+          "name": "policyTag",
+          "Name": {
+            "name": "policyTagName"
+          }
+        },
+        "Responsibility": {
+          "name": "policyResp",
+          "User": {
+            "name": "policyRespUser",
+            "Id": {
+              "name": "policyRespUserId"
+            },
+            "FirstName": {
+              "name": "policyRespUserFirstName"
+            },
+            "LastName": {
+              "name": "policyRespUserLastName"
+            },
+            "EmailAddress": {
+              "name": "policyRespUserEmail"
+            }
+          },
+          "Group": {
+            "name": "policyRespGroup",
+            "Id": {
+              "name": "policyRespGroupId"
+            },
+            "GroupName": {
+              "name": "policyRespGroupName"
+            }
+          },
+          "Role": {
+            "name": "policyRespRole",
+            "Signifier": {
+              "name": "policyRespRoleName"
+            }
+          }
+        },
+        "StringAttribute": [
+          {
+            "name": "policyDescription",
+            "labelId": "${attributeType:description}",
+            "Value": {
+              "name": "policyDescriptionValue"
+            }
+          },
+          {
+            "name": "policyRule",
+            "labelId": "${attributeType:rule}",
+            "Value": {
+              "name": "policyRuleValue"
+            }
+          }
+        ],
+        "Relation": [
+          {
+            "name": "policyGovernanceOut",
+            "type": "SOURCE",
+            "TargetAsset": {
+              "name": "policyGovernanceOutAsset",
+              "Id": {
+                "name": "policyGovernanceOutAssetId"
+              },
+              "Signifier": {
+                "name": "policyGovernanceOutAssetFullName"
+              },
+              "DisplayName": {
+                "name": "policyGovernanceOutAssetName"
+              },
+              "AssetType": {
+                "name": "policyGovernanceOutAssetType",
+                "Id": {
+                  "name": "policyGovernanceOutAssetTypeId"
+                },
+                "Signifier": {
+                  "name": "policyGovernanceOutAssetTypeName"
+                }
+              }
+            },
+            "Filter": {
+              "Field": {
+                "name": "policyGovernanceOutAssetTypeId",
+                "operator": "IN",
+                "values": "${assetTypes:governance}",
+                "descendants": true
+              }
+            }
+          },
+          {
+            "name": "policyGovernanceIn",
+            "type": "TARGET",
+            "SourceAsset": {
+              "name": "policyGovernanceInAsset",
+              "Id": {
+                "name": "policyGovernanceInAssetId"
+              },
+              "Signifier": {
+                "name": "policyGovernanceInAssetFullName"
+              },
+              "DisplayName": {
+                "name": "policyGovernanceInAssetName"
+              },
+              "AssetType": {
+                "name": "policyGovernanceInAssetType",
+                "Id": {
+                  "name": "policyGovernanceInAssetTypeId"
+                },
+                "Signifier": {
+                  "name": "policyGovernanceInAssetTypeName"
+                }
+              }
+            },
+            "Filter": {
+              "Field": {
+                "name": "policyGovernanceInAssetTypeId",
+                "operator": "IN",
+                "values": "${assetTypes:governance}",
+                "descendants": true
+              }
+            }
+          },
+          {
+            "name": "policyGovernsOut",
+            "type": "SOURCE",
+            "TargetAsset": {
+              "name": "policyGovernsOutAsset",
+              "Id": {
+                "name": "policyGovernsOutAssetId"
+              },
+              "Signifier": {
+                "name": "policyGovernsOutAssetFullName"
+              },
+              "DisplayName": {
+                "name": "policyGovernsOutAssetName"
+              },
+              "AssetType": {
+                "name": "policyGovernsOutAssetType",
+                "Id": {
+                  "name": "policyGovernsOutAssetTypeId"
+                },
+                "Signifier": {
+                  "name": "policyGovernsOutAssetTypeName"
+                }
+              }
+            },
+            "Filter": {
+              "Field": {
+                "name": "policyGovernsOutAssetTypeId",
+                "operator": "IN",
+                "values": "${assetTypes:governed}",
+                "descendants": true
+              }
+            }
+          },
+          {
+            "name": "policyGovernsIn",
+            "type": "TARGET",
+            "SourceAsset": {
+              "name": "policyGovernsInAsset",
+              "Id": {
+                "name": "policyGovernsInAssetId"
+              },
+              "Signifier": {
+                "name": "policyGovernsInAssetFullName"
+              },
+              "DisplayName": {
+                "name": "policyGovernsInAssetName"
+              },
+              "AssetType": {
+                "name": "policyGovernsInAssetType",
+                "Id": {
+                  "name": "policyGovernsInAssetTypeId"
+                },
+                "Signifier": {
+                  "name": "policyGovernsInAssetTypeName"
+                }
+              }
+            },
+            "Filter": {
+              "Field": {
+                "name": "policyGovernsInAssetTypeId",
+                "operator": "IN",
+                "values": "${assetTypes:governed}",
+                "descendants": true
+              }
+            }
+          }
+        ],
+        "Filter": {
+          "AND": [
+            {
+              "Field": {
+                "name": "policyTypeId",
+                "operator": "IN",
+                "values": "${assetTypes:policy}",
+                "descendants": true
+              }
+            }
+          ]
+        },
+        "Order": [
+          {
+            "Field": {
+              "name": "policyId",
+              "order": "ASC"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

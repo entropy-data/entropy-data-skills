@@ -19,6 +19,7 @@ When a user request matches a skill, **read the corresponding `SKILL.md` complet
 | Governance | Reviewing or improving a semantic namespace, ontology, or business glossary, proposing changes on a namespace branch | `skills/semantic-namespace-review/SKILL.md` |
 | Governance | Ungoverned or shadow data, how much of the data estate is covered by data products, broken asset references | `skills/unmanaged-data-finder/SKILL.md` |
 | Governance | Building custom metrics or KPIs, creating or changing an Insights dashboard, configuring a chart in Insights | `skills/insights-dashboards/SKILL.md` |
+| Governance | Migrating from Collibra (or another data catalog) to Entropy Data, assessing a Collibra instance, importing a Collibra glossary, policies, or data products | `skills/catalog-migration/SKILL.md` |
 | Data Product Owners | How their data products are doing, who uses them, pending access requests | `skills/dataproduct-health-briefing/SKILL.md` |
 | Data Product Owners | What breaks if a contract or product changes or is retired; reviewing a contract pull request | `skills/contract-change-review/SKILL.md` |
 | Data Product Builders | Which data to use for a use case, whether a data product is fit for purpose | `skills/data-discovery/SKILL.md` |
@@ -30,7 +31,7 @@ Every skill verifies the CLI connection first (`entropy-data connection test`, s
 
 ## Conventions when running skills
 
-- **Read-only by default.** (`semantic-namespace-review` writes only a namespace branch, after confirmation, and never merges; `insights-dashboards` saves a semantic model or dashboard only after confirmation; `dataproduct-from-assets` creates data products only after confirmation, and never changes an existing one.) Otherwise only `list`, `get`, `yaml`, `branches changes`, `search query`, `semantics search`, `star-status`, `events poll`, `schemas get`, `organization get`, `connection test|list`, and `export dir` run without asking. Every other command needs the user's explicit confirmation, naming the exact resources.
+- **Read-only by default.** (`semantic-namespace-review` writes only a namespace branch, after confirmation, and never merges; `insights-dashboards` saves a semantic model or dashboard only after confirmation; `dataproduct-from-assets` creates data products only after confirmation, and never changes an existing one; `catalog-migration` writes only after confirmation per step, creates new teams with `teams put`, applies policies, classification schemes, and draft data products with `apply dir` after a dry run and never with `--prune`, and writes the glossary into a new namespace, or onto a branch of an existing one that it never merges.) Otherwise only `list`, `get`, `yaml`, `branches changes`, `search query`, `semantics search`, `star-status`, `events poll`, `schemas get`, `organization get`, `connection test|list`, and `export dir` run without asking. Every other command needs the user's explicit confirmation, naming the exact resources.
 - **Never reveal secrets.** Never run `connection get --show-api-key`, `integrations get`, or `git-credentials get|list`, and never pass `--api-key` on the command line.
 - **Do not notify people** (comments, messages, emails) without explicit confirmation; draft instead.
 - **Evidence for every finding**, and label heuristic findings as "possible".

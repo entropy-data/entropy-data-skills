@@ -1,0 +1,71 @@
+{
+  "_comment": "Asset, attribute and relation types the ViewConfigs use, by key. collect.py resolves each entry against the instance: first by id, then by publicId, then by name (relation types by head, role and tail). Ids and public ids are the packaged ones where Collibra documents them; leave them out where not. To fit a customized metamodel, add or change entries here, never in the ViewConfigs.",
+  "assetTypes": {
+    "businessTerm": [{ "name": "Business Term", "id": "00000000-0000-0000-0000-000000011001" }],
+    "acronym": [{ "name": "Acronym" }],
+    "dataCategory": [{ "name": "Data Category", "publicId": "DataCategory", "id": "00000000-0000-0000-0000-000000031109" }],
+    "policy": [{ "name": "Policy" }, { "name": "Business Rule" }],
+    "governance": [{ "name": "Policy" }, { "name": "Rule" }],
+    "governed": [
+      { "name": "Business Term", "id": "00000000-0000-0000-0000-000000011001" },
+      { "name": "Data Category", "publicId": "DataCategory", "id": "00000000-0000-0000-0000-000000031109" },
+      { "name": "Data Product", "publicId": "DataProduct", "id": "00000000-0000-0000-0000-000000050000" },
+      { "name": "Data Set" },
+      { "name": "Table", "publicId": "Table", "id": "00000000-0000-0000-0000-000000031007" },
+      { "name": "Column", "publicId": "Column", "id": "00000000-0000-0000-0000-000000031008" }
+    ],
+    "dataQualityRule": [{ "name": "Data Quality Rule" }],
+    "dataQualityMetric": [{ "name": "Data Quality Metric" }],
+    "dataQualityDimension": [{ "name": "Data Quality Dimension" }],
+    "ruleTarget": [
+      { "name": "Column", "publicId": "Column", "id": "00000000-0000-0000-0000-000000031008" },
+      { "name": "Table", "publicId": "Table", "id": "00000000-0000-0000-0000-000000031007" },
+      { "name": "Data Set" },
+      { "name": "Data Product", "publicId": "DataProduct", "id": "00000000-0000-0000-0000-000000050000" }
+    ],
+    "marketplaceItem": [
+      { "name": "Data Product", "publicId": "DataProduct", "id": "00000000-0000-0000-0000-000000050000" },
+      { "name": "Data Set" }
+    ],
+    "dataProductPort": [{ "name": "Data Product Port", "id": "00000000-0000-0000-0000-000000050004" }],
+    "dataContract": [{ "name": "Data Contract", "id": "00000000-0000-0000-0000-000000050003" }],
+    "table": [{ "name": "Table", "publicId": "Table", "id": "00000000-0000-0000-0000-000000031007" }],
+    "column": [{ "name": "Column", "publicId": "Column", "id": "00000000-0000-0000-0000-000000031008" }]
+  },
+  "attributeTypes": {
+    "definition": { "name": "Definition", "publicId": "Definition", "id": "00000000-0000-0000-0000-000000000202" },
+    "description": { "name": "Description", "publicId": "Description", "id": "00000000-0000-0000-0000-000000003114" },
+    "example": { "name": "Descriptive Example", "publicId": "DescriptiveExample", "id": "00000000-0000-0000-0000-000000003115" },
+    "note": { "name": "Note", "publicId": "Note", "id": "00000000-0000-0000-0000-000000003116" },
+    "rule": { "name": "Rule", "publicId": "Rule" },
+    "predicate": { "name": "Predicate", "publicId": "Predicate" },
+    "threshold": { "name": "Threshold", "publicId": "Threshold" },
+    "technicalDataType": { "name": "Technical Data Type", "publicId": "TechnicalDataType", "id": "00000000-0000-0000-0000-000000000219" },
+    "isPrimaryKey": { "name": "Is Primary Key", "publicId": "IsPrimaryKey" },
+    "isNullable": { "name": "Is Nullable", "publicId": "IsNullable", "id": "00000000-0000-0000-0001-000500000011" },
+    "pii": { "name": "Personally Identifiable Information", "publicId": "PersonallyIdentifiableInformation" },
+    "columnPosition": { "name": "Column Position" }
+  },
+  "relationTypes": {
+    "synonym": { "publicId": "BusinessTermSynonymBusinessTerm", "head": "Business Term", "role": "synonym", "coRole": "synonym of", "tail": "Business Term" },
+    "broader": { "publicId": "BusinessAssetGroupsBusinessAsset", "head": "Business Asset", "role": "groups", "coRole": "grouped by", "tail": "Business Asset" },
+    "related": { "publicId": "AssetRelatedToAsset", "head": "Asset", "role": "related to", "coRole": "impacted by", "tail": "Asset" },
+    "acronym": { "publicId": "BusinessAssetHasAcronymAcronym", "id": "00000000-0000-0000-0000-000000007030", "head": "Business Asset", "role": "has acronym", "coRole": "is acronym for", "tail": "Acronym" },
+    "outputPort": { "publicId": "DataProductHasOutputPort", "head": "Data Product", "role": "exposes data as", "coRole": "is output port for", "tail": "Data Product Port" }
+  },
+  "categories": {
+    "_comment": "What each asset type becomes, for the assessment. An asset type counts in the category of its nearest listed ancestor; anything else is 'other' and has no home.",
+    "glossary": ["Business Term"],
+    "governance": ["Policy", "Rule"],
+    "classification": ["Data Category"],
+    "quality": ["Data Quality Rule", "Data Quality Metric", "Data Quality Dimension"],
+    "item": ["Data Product", "Data Product Port", "Data Contract", "Data Set"],
+    "technical": ["Data Asset", "Technology Asset", "Report"]
+  },
+  "urls": {
+    "_comment": "Links back to Collibra. The asset page is documented (workflow samples link to {base}/asset/{id}); the domain and community pages are not, check them on the instance.",
+    "asset": "{base}/asset/{id}",
+    "domain": "{base}/domain/{id}",
+    "community": "{base}/community/{id}"
+  }
+}

@@ -1,0 +1,389 @@
+{
+  "ViewConfig": {
+    "displayStart": 0,
+    "displayLength": 500,
+    "Resources": {
+      "Asset": {
+        "name": "term",
+        "Id": {
+          "name": "termId"
+        },
+        "Signifier": {
+          "name": "termFullName"
+        },
+        "DisplayName": {
+          "name": "termName"
+        },
+        "AssetType": {
+          "name": "termType",
+          "Id": {
+            "name": "termTypeId"
+          },
+          "Signifier": {
+            "name": "termTypeName"
+          }
+        },
+        "Status": {
+          "name": "termStatus",
+          "Signifier": {
+            "name": "termStatusName"
+          }
+        },
+        "Domain": {
+          "name": "termDomain",
+          "Id": {
+            "name": "termDomainId"
+          },
+          "Name": {
+            "name": "termDomainName"
+          },
+          "Community": {
+            "name": "termCommunity",
+            "Id": {
+              "name": "termCommunityId"
+            }
+          }
+        },
+        "Tag": {
+          "name": "termTag",
+          "Name": {
+            "name": "termTagName"
+          }
+        },
+        "Responsibility": {
+          "name": "termResp",
+          "User": {
+            "name": "termRespUser",
+            "Id": {
+              "name": "termRespUserId"
+            },
+            "FirstName": {
+              "name": "termRespUserFirstName"
+            },
+            "LastName": {
+              "name": "termRespUserLastName"
+            },
+            "EmailAddress": {
+              "name": "termRespUserEmail"
+            }
+          },
+          "Group": {
+            "name": "termRespGroup",
+            "Id": {
+              "name": "termRespGroupId"
+            },
+            "GroupName": {
+              "name": "termRespGroupName"
+            }
+          },
+          "Role": {
+            "name": "termRespRole",
+            "Signifier": {
+              "name": "termRespRoleName"
+            }
+          }
+        },
+        "StringAttribute": [
+          {
+            "name": "termDefinition",
+            "labelId": "${attributeType:definition}",
+            "Value": {
+              "name": "termDefinitionValue"
+            }
+          },
+          {
+            "name": "termDescription",
+            "labelId": "${attributeType:description}",
+            "Value": {
+              "name": "termDescriptionValue"
+            }
+          },
+          {
+            "name": "termExample",
+            "labelId": "${attributeType:example}",
+            "Value": {
+              "name": "termExampleValue"
+            }
+          },
+          {
+            "name": "termNote",
+            "labelId": "${attributeType:note}",
+            "Value": {
+              "name": "termNoteValue"
+            }
+          }
+        ],
+        "Relation": [
+          {
+            "name": "termSynonymOut",
+            "type": "SOURCE",
+            "typeId": "${relationType:synonym}",
+            "TargetAsset": {
+              "name": "termSynonymOutAsset",
+              "Id": {
+                "name": "termSynonymOutAssetId"
+              },
+              "Signifier": {
+                "name": "termSynonymOutAssetFullName"
+              },
+              "DisplayName": {
+                "name": "termSynonymOutAssetName"
+              },
+              "AssetType": {
+                "name": "termSynonymOutAssetType",
+                "Id": {
+                  "name": "termSynonymOutAssetTypeId"
+                },
+                "Signifier": {
+                  "name": "termSynonymOutAssetTypeName"
+                }
+              }
+            }
+          },
+          {
+            "name": "termSynonymIn",
+            "type": "TARGET",
+            "typeId": "${relationType:synonym}",
+            "SourceAsset": {
+              "name": "termSynonymInAsset",
+              "Id": {
+                "name": "termSynonymInAssetId"
+              },
+              "Signifier": {
+                "name": "termSynonymInAssetFullName"
+              },
+              "DisplayName": {
+                "name": "termSynonymInAssetName"
+              },
+              "AssetType": {
+                "name": "termSynonymInAssetType",
+                "Id": {
+                  "name": "termSynonymInAssetTypeId"
+                },
+                "Signifier": {
+                  "name": "termSynonymInAssetTypeName"
+                }
+              }
+            }
+          },
+          {
+            "name": "termGroupsOut",
+            "type": "SOURCE",
+            "typeId": "${relationType:broader}",
+            "TargetAsset": {
+              "name": "termGroupsOutAsset",
+              "Id": {
+                "name": "termGroupsOutAssetId"
+              },
+              "Signifier": {
+                "name": "termGroupsOutAssetFullName"
+              },
+              "DisplayName": {
+                "name": "termGroupsOutAssetName"
+              },
+              "AssetType": {
+                "name": "termGroupsOutAssetType",
+                "Id": {
+                  "name": "termGroupsOutAssetTypeId"
+                },
+                "Signifier": {
+                  "name": "termGroupsOutAssetTypeName"
+                }
+              }
+            }
+          },
+          {
+            "name": "termGroupsIn",
+            "type": "TARGET",
+            "typeId": "${relationType:broader}",
+            "SourceAsset": {
+              "name": "termGroupsInAsset",
+              "Id": {
+                "name": "termGroupsInAssetId"
+              },
+              "Signifier": {
+                "name": "termGroupsInAssetFullName"
+              },
+              "DisplayName": {
+                "name": "termGroupsInAssetName"
+              },
+              "AssetType": {
+                "name": "termGroupsInAssetType",
+                "Id": {
+                  "name": "termGroupsInAssetTypeId"
+                },
+                "Signifier": {
+                  "name": "termGroupsInAssetTypeName"
+                }
+              }
+            }
+          },
+          {
+            "name": "termRelatedOut",
+            "type": "SOURCE",
+            "typeId": "${relationType:related}",
+            "TargetAsset": {
+              "name": "termRelatedOutAsset",
+              "Id": {
+                "name": "termRelatedOutAssetId"
+              },
+              "Signifier": {
+                "name": "termRelatedOutAssetFullName"
+              },
+              "DisplayName": {
+                "name": "termRelatedOutAssetName"
+              },
+              "AssetType": {
+                "name": "termRelatedOutAssetType",
+                "Id": {
+                  "name": "termRelatedOutAssetTypeId"
+                },
+                "Signifier": {
+                  "name": "termRelatedOutAssetTypeName"
+                }
+              }
+            }
+          },
+          {
+            "name": "termRelatedIn",
+            "type": "TARGET",
+            "typeId": "${relationType:related}",
+            "SourceAsset": {
+              "name": "termRelatedInAsset",
+              "Id": {
+                "name": "termRelatedInAssetId"
+              },
+              "Signifier": {
+                "name": "termRelatedInAssetFullName"
+              },
+              "DisplayName": {
+                "name": "termRelatedInAssetName"
+              },
+              "AssetType": {
+                "name": "termRelatedInAssetType",
+                "Id": {
+                  "name": "termRelatedInAssetTypeId"
+                },
+                "Signifier": {
+                  "name": "termRelatedInAssetTypeName"
+                }
+              }
+            }
+          },
+          {
+            "name": "termAcronymOut",
+            "type": "SOURCE",
+            "typeId": "${relationType:acronym}",
+            "TargetAsset": {
+              "name": "termAcronymOutAsset",
+              "Id": {
+                "name": "termAcronymOutAssetId"
+              },
+              "Signifier": {
+                "name": "termAcronymOutAssetFullName"
+              },
+              "DisplayName": {
+                "name": "termAcronymOutAssetName"
+              },
+              "AssetType": {
+                "name": "termAcronymOutAssetType",
+                "Id": {
+                  "name": "termAcronymOutAssetTypeId"
+                },
+                "Signifier": {
+                  "name": "termAcronymOutAssetTypeName"
+                }
+              }
+            }
+          },
+          {
+            "name": "termCategoryOut",
+            "type": "SOURCE",
+            "TargetAsset": {
+              "name": "termCategoryOutAsset",
+              "Id": {
+                "name": "termCategoryOutAssetId"
+              },
+              "Signifier": {
+                "name": "termCategoryOutAssetFullName"
+              },
+              "DisplayName": {
+                "name": "termCategoryOutAssetName"
+              },
+              "AssetType": {
+                "name": "termCategoryOutAssetType",
+                "Id": {
+                  "name": "termCategoryOutAssetTypeId"
+                },
+                "Signifier": {
+                  "name": "termCategoryOutAssetTypeName"
+                }
+              }
+            },
+            "Filter": {
+              "Field": {
+                "name": "termCategoryOutAssetTypeId",
+                "operator": "IN",
+                "values": "${assetTypes:dataCategory}",
+                "descendants": true
+              }
+            }
+          },
+          {
+            "name": "termCategoryIn",
+            "type": "TARGET",
+            "SourceAsset": {
+              "name": "termCategoryInAsset",
+              "Id": {
+                "name": "termCategoryInAssetId"
+              },
+              "Signifier": {
+                "name": "termCategoryInAssetFullName"
+              },
+              "DisplayName": {
+                "name": "termCategoryInAssetName"
+              },
+              "AssetType": {
+                "name": "termCategoryInAssetType",
+                "Id": {
+                  "name": "termCategoryInAssetTypeId"
+                },
+                "Signifier": {
+                  "name": "termCategoryInAssetTypeName"
+                }
+              }
+            },
+            "Filter": {
+              "Field": {
+                "name": "termCategoryInAssetTypeId",
+                "operator": "IN",
+                "values": "${assetTypes:dataCategory}",
+                "descendants": true
+              }
+            }
+          }
+        ],
+        "Filter": {
+          "AND": [
+            {
+              "Field": {
+                "name": "termTypeId",
+                "operator": "IN",
+                "values": "${assetTypes:businessTerm}",
+                "descendants": true
+              }
+            }
+          ]
+        },
+        "Order": [
+          {
+            "Field": {
+              "name": "termId",
+              "order": "ASC"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

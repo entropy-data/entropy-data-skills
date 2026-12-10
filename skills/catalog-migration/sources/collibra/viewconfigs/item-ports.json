@@ -1,0 +1,190 @@
+{
+  "ViewConfig": {
+    "displayStart": 0,
+    "displayLength": 200,
+    "Resources": {
+      "Asset": {
+        "name": "port",
+        "Id": {
+          "name": "portId"
+        },
+        "Signifier": {
+          "name": "portFullName"
+        },
+        "DisplayName": {
+          "name": "portName"
+        },
+        "AssetType": {
+          "name": "portType",
+          "Id": {
+            "name": "portTypeId"
+          },
+          "Signifier": {
+            "name": "portTypeName"
+          }
+        },
+        "Relation": [
+          {
+            "name": "portTableOut",
+            "type": "SOURCE",
+            "TargetAsset": {
+              "name": "portTableOutAsset",
+              "Id": {
+                "name": "portTableOutAssetId"
+              },
+              "Signifier": {
+                "name": "portTableOutAssetFullName"
+              },
+              "DisplayName": {
+                "name": "portTableOutAssetName"
+              },
+              "AssetType": {
+                "name": "portTableOutAssetType",
+                "Id": {
+                  "name": "portTableOutAssetTypeId"
+                },
+                "Signifier": {
+                  "name": "portTableOutAssetTypeName"
+                }
+              }
+            },
+            "Filter": {
+              "Field": {
+                "name": "portTableOutAssetTypeId",
+                "operator": "IN",
+                "values": "${assetTypes:table}",
+                "descendants": true
+              }
+            }
+          },
+          {
+            "name": "portTableIn",
+            "type": "TARGET",
+            "SourceAsset": {
+              "name": "portTableInAsset",
+              "Id": {
+                "name": "portTableInAssetId"
+              },
+              "Signifier": {
+                "name": "portTableInAssetFullName"
+              },
+              "DisplayName": {
+                "name": "portTableInAssetName"
+              },
+              "AssetType": {
+                "name": "portTableInAssetType",
+                "Id": {
+                  "name": "portTableInAssetTypeId"
+                },
+                "Signifier": {
+                  "name": "portTableInAssetTypeName"
+                }
+              }
+            },
+            "Filter": {
+              "Field": {
+                "name": "portTableInAssetTypeId",
+                "operator": "IN",
+                "values": "${assetTypes:table}",
+                "descendants": true
+              }
+            }
+          },
+          {
+            "name": "portContractOut",
+            "type": "SOURCE",
+            "TargetAsset": {
+              "name": "portContractOutAsset",
+              "Id": {
+                "name": "portContractOutAssetId"
+              },
+              "Signifier": {
+                "name": "portContractOutAssetFullName"
+              },
+              "DisplayName": {
+                "name": "portContractOutAssetName"
+              },
+              "AssetType": {
+                "name": "portContractOutAssetType",
+                "Id": {
+                  "name": "portContractOutAssetTypeId"
+                },
+                "Signifier": {
+                  "name": "portContractOutAssetTypeName"
+                }
+              }
+            },
+            "Filter": {
+              "Field": {
+                "name": "portContractOutAssetTypeId",
+                "operator": "IN",
+                "values": "${assetTypes:dataContract}",
+                "descendants": true
+              }
+            }
+          },
+          {
+            "name": "portContractIn",
+            "type": "TARGET",
+            "SourceAsset": {
+              "name": "portContractInAsset",
+              "Id": {
+                "name": "portContractInAssetId"
+              },
+              "Signifier": {
+                "name": "portContractInAssetFullName"
+              },
+              "DisplayName": {
+                "name": "portContractInAssetName"
+              },
+              "AssetType": {
+                "name": "portContractInAssetType",
+                "Id": {
+                  "name": "portContractInAssetTypeId"
+                },
+                "Signifier": {
+                  "name": "portContractInAssetTypeName"
+                }
+              }
+            },
+            "Filter": {
+              "Field": {
+                "name": "portContractInAssetTypeId",
+                "operator": "IN",
+                "values": "${assetTypes:dataContract}",
+                "descendants": true
+              }
+            }
+          }
+        ],
+        "Filter": {
+          "AND": [
+            {
+              "Field": {
+                "name": "portTypeId",
+                "operator": "IN",
+                "values": "${assetTypes:dataProductPort}",
+                "descendants": true
+              }
+            },
+            {
+              "Field": {
+                "name": "portId",
+                "operator": "IN",
+                "values": "${ids}"
+              }
+            }
+          ]
+        },
+        "Order": [
+          {
+            "Field": {
+              "name": "portId",
+              "order": "ASC"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

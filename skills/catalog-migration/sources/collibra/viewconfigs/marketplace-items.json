@@ -1,0 +1,615 @@
+{
+  "ViewConfig": {
+    "displayStart": 0,
+    "displayLength": 200,
+    "Resources": {
+      "Asset": {
+        "name": "item",
+        "Id": {
+          "name": "itemId"
+        },
+        "Signifier": {
+          "name": "itemFullName"
+        },
+        "DisplayName": {
+          "name": "itemName"
+        },
+        "AssetType": {
+          "name": "itemType",
+          "Id": {
+            "name": "itemTypeId"
+          },
+          "Signifier": {
+            "name": "itemTypeName"
+          }
+        },
+        "Status": {
+          "name": "itemStatus",
+          "Signifier": {
+            "name": "itemStatusName"
+          }
+        },
+        "Domain": {
+          "name": "itemDomain",
+          "Id": {
+            "name": "itemDomainId"
+          },
+          "Name": {
+            "name": "itemDomainName"
+          },
+          "Community": {
+            "name": "itemCommunity",
+            "Id": {
+              "name": "itemCommunityId"
+            }
+          }
+        },
+        "Tag": {
+          "name": "itemTag",
+          "Name": {
+            "name": "itemTagName"
+          }
+        },
+        "Responsibility": {
+          "name": "itemResp",
+          "User": {
+            "name": "itemRespUser",
+            "Id": {
+              "name": "itemRespUserId"
+            },
+            "FirstName": {
+              "name": "itemRespUserFirstName"
+            },
+            "LastName": {
+              "name": "itemRespUserLastName"
+            },
+            "EmailAddress": {
+              "name": "itemRespUserEmail"
+            }
+          },
+          "Group": {
+            "name": "itemRespGroup",
+            "Id": {
+              "name": "itemRespGroupId"
+            },
+            "GroupName": {
+              "name": "itemRespGroupName"
+            }
+          },
+          "Role": {
+            "name": "itemRespRole",
+            "Signifier": {
+              "name": "itemRespRoleName"
+            }
+          }
+        },
+        "StringAttribute": [
+          {
+            "name": "itemDescription",
+            "labelId": "${attributeType:description}",
+            "Value": {
+              "name": "itemDescriptionValue"
+            }
+          },
+          {
+            "name": "itemDefinition",
+            "labelId": "${attributeType:definition}",
+            "Value": {
+              "name": "itemDefinitionValue"
+            }
+          }
+        ],
+        "Relation": [
+          {
+            "name": "itemPortOut",
+            "type": "SOURCE",
+            "typeId": "${relationType:outputPort}",
+            "TargetAsset": {
+              "name": "itemPortOutAsset",
+              "Id": {
+                "name": "itemPortOutAssetId"
+              },
+              "Signifier": {
+                "name": "itemPortOutAssetFullName"
+              },
+              "DisplayName": {
+                "name": "itemPortOutAssetName"
+              },
+              "AssetType": {
+                "name": "itemPortOutAssetType",
+                "Id": {
+                  "name": "itemPortOutAssetTypeId"
+                },
+                "Signifier": {
+                  "name": "itemPortOutAssetTypeName"
+                }
+              }
+            }
+          },
+          {
+            "name": "itemTableOut",
+            "type": "SOURCE",
+            "TargetAsset": {
+              "name": "itemTableOutAsset",
+              "Id": {
+                "name": "itemTableOutAssetId"
+              },
+              "Signifier": {
+                "name": "itemTableOutAssetFullName"
+              },
+              "DisplayName": {
+                "name": "itemTableOutAssetName"
+              },
+              "AssetType": {
+                "name": "itemTableOutAssetType",
+                "Id": {
+                  "name": "itemTableOutAssetTypeId"
+                },
+                "Signifier": {
+                  "name": "itemTableOutAssetTypeName"
+                }
+              }
+            },
+            "Filter": {
+              "Field": {
+                "name": "itemTableOutAssetTypeId",
+                "operator": "IN",
+                "values": "${assetTypes:table}",
+                "descendants": true
+              }
+            }
+          },
+          {
+            "name": "itemTableIn",
+            "type": "TARGET",
+            "SourceAsset": {
+              "name": "itemTableInAsset",
+              "Id": {
+                "name": "itemTableInAssetId"
+              },
+              "Signifier": {
+                "name": "itemTableInAssetFullName"
+              },
+              "DisplayName": {
+                "name": "itemTableInAssetName"
+              },
+              "AssetType": {
+                "name": "itemTableInAssetType",
+                "Id": {
+                  "name": "itemTableInAssetTypeId"
+                },
+                "Signifier": {
+                  "name": "itemTableInAssetTypeName"
+                }
+              }
+            },
+            "Filter": {
+              "Field": {
+                "name": "itemTableInAssetTypeId",
+                "operator": "IN",
+                "values": "${assetTypes:table}",
+                "descendants": true
+              }
+            }
+          },
+          {
+            "name": "itemColumnOut",
+            "type": "SOURCE",
+            "TargetAsset": {
+              "name": "itemColumnOutAsset",
+              "Id": {
+                "name": "itemColumnOutAssetId"
+              },
+              "Signifier": {
+                "name": "itemColumnOutAssetFullName"
+              },
+              "DisplayName": {
+                "name": "itemColumnOutAssetName"
+              },
+              "AssetType": {
+                "name": "itemColumnOutAssetType",
+                "Id": {
+                  "name": "itemColumnOutAssetTypeId"
+                },
+                "Signifier": {
+                  "name": "itemColumnOutAssetTypeName"
+                }
+              }
+            },
+            "Filter": {
+              "Field": {
+                "name": "itemColumnOutAssetTypeId",
+                "operator": "IN",
+                "values": "${assetTypes:column}",
+                "descendants": true
+              }
+            }
+          },
+          {
+            "name": "itemColumnIn",
+            "type": "TARGET",
+            "SourceAsset": {
+              "name": "itemColumnInAsset",
+              "Id": {
+                "name": "itemColumnInAssetId"
+              },
+              "Signifier": {
+                "name": "itemColumnInAssetFullName"
+              },
+              "DisplayName": {
+                "name": "itemColumnInAssetName"
+              },
+              "AssetType": {
+                "name": "itemColumnInAssetType",
+                "Id": {
+                  "name": "itemColumnInAssetTypeId"
+                },
+                "Signifier": {
+                  "name": "itemColumnInAssetTypeName"
+                }
+              }
+            },
+            "Filter": {
+              "Field": {
+                "name": "itemColumnInAssetTypeId",
+                "operator": "IN",
+                "values": "${assetTypes:column}",
+                "descendants": true
+              }
+            }
+          },
+          {
+            "name": "itemTermOut",
+            "type": "SOURCE",
+            "TargetAsset": {
+              "name": "itemTermOutAsset",
+              "Id": {
+                "name": "itemTermOutAssetId"
+              },
+              "Signifier": {
+                "name": "itemTermOutAssetFullName"
+              },
+              "DisplayName": {
+                "name": "itemTermOutAssetName"
+              },
+              "AssetType": {
+                "name": "itemTermOutAssetType",
+                "Id": {
+                  "name": "itemTermOutAssetTypeId"
+                },
+                "Signifier": {
+                  "name": "itemTermOutAssetTypeName"
+                }
+              }
+            },
+            "Filter": {
+              "Field": {
+                "name": "itemTermOutAssetTypeId",
+                "operator": "IN",
+                "values": "${assetTypes:businessTerm}",
+                "descendants": true
+              }
+            }
+          },
+          {
+            "name": "itemTermIn",
+            "type": "TARGET",
+            "SourceAsset": {
+              "name": "itemTermInAsset",
+              "Id": {
+                "name": "itemTermInAssetId"
+              },
+              "Signifier": {
+                "name": "itemTermInAssetFullName"
+              },
+              "DisplayName": {
+                "name": "itemTermInAssetName"
+              },
+              "AssetType": {
+                "name": "itemTermInAssetType",
+                "Id": {
+                  "name": "itemTermInAssetTypeId"
+                },
+                "Signifier": {
+                  "name": "itemTermInAssetTypeName"
+                }
+              }
+            },
+            "Filter": {
+              "Field": {
+                "name": "itemTermInAssetTypeId",
+                "operator": "IN",
+                "values": "${assetTypes:businessTerm}",
+                "descendants": true
+              }
+            }
+          },
+          {
+            "name": "itemPolicyOut",
+            "type": "SOURCE",
+            "TargetAsset": {
+              "name": "itemPolicyOutAsset",
+              "Id": {
+                "name": "itemPolicyOutAssetId"
+              },
+              "Signifier": {
+                "name": "itemPolicyOutAssetFullName"
+              },
+              "DisplayName": {
+                "name": "itemPolicyOutAssetName"
+              },
+              "AssetType": {
+                "name": "itemPolicyOutAssetType",
+                "Id": {
+                  "name": "itemPolicyOutAssetTypeId"
+                },
+                "Signifier": {
+                  "name": "itemPolicyOutAssetTypeName"
+                }
+              }
+            },
+            "Filter": {
+              "Field": {
+                "name": "itemPolicyOutAssetTypeId",
+                "operator": "IN",
+                "values": "${assetTypes:policy}",
+                "descendants": true
+              }
+            }
+          },
+          {
+            "name": "itemPolicyIn",
+            "type": "TARGET",
+            "SourceAsset": {
+              "name": "itemPolicyInAsset",
+              "Id": {
+                "name": "itemPolicyInAssetId"
+              },
+              "Signifier": {
+                "name": "itemPolicyInAssetFullName"
+              },
+              "DisplayName": {
+                "name": "itemPolicyInAssetName"
+              },
+              "AssetType": {
+                "name": "itemPolicyInAssetType",
+                "Id": {
+                  "name": "itemPolicyInAssetTypeId"
+                },
+                "Signifier": {
+                  "name": "itemPolicyInAssetTypeName"
+                }
+              }
+            },
+            "Filter": {
+              "Field": {
+                "name": "itemPolicyInAssetTypeId",
+                "operator": "IN",
+                "values": "${assetTypes:policy}",
+                "descendants": true
+              }
+            }
+          },
+          {
+            "name": "itemCategoryOut",
+            "type": "SOURCE",
+            "TargetAsset": {
+              "name": "itemCategoryOutAsset",
+              "Id": {
+                "name": "itemCategoryOutAssetId"
+              },
+              "Signifier": {
+                "name": "itemCategoryOutAssetFullName"
+              },
+              "DisplayName": {
+                "name": "itemCategoryOutAssetName"
+              },
+              "AssetType": {
+                "name": "itemCategoryOutAssetType",
+                "Id": {
+                  "name": "itemCategoryOutAssetTypeId"
+                },
+                "Signifier": {
+                  "name": "itemCategoryOutAssetTypeName"
+                }
+              }
+            },
+            "Filter": {
+              "Field": {
+                "name": "itemCategoryOutAssetTypeId",
+                "operator": "IN",
+                "values": "${assetTypes:dataCategory}",
+                "descendants": true
+              }
+            }
+          },
+          {
+            "name": "itemCategoryIn",
+            "type": "TARGET",
+            "SourceAsset": {
+              "name": "itemCategoryInAsset",
+              "Id": {
+                "name": "itemCategoryInAssetId"
+              },
+              "Signifier": {
+                "name": "itemCategoryInAssetFullName"
+              },
+              "DisplayName": {
+                "name": "itemCategoryInAssetName"
+              },
+              "AssetType": {
+                "name": "itemCategoryInAssetType",
+                "Id": {
+                  "name": "itemCategoryInAssetTypeId"
+                },
+                "Signifier": {
+                  "name": "itemCategoryInAssetTypeName"
+                }
+              }
+            },
+            "Filter": {
+              "Field": {
+                "name": "itemCategoryInAssetTypeId",
+                "operator": "IN",
+                "values": "${assetTypes:dataCategory}",
+                "descendants": true
+              }
+            }
+          },
+          {
+            "name": "itemRuleOut",
+            "type": "SOURCE",
+            "TargetAsset": {
+              "name": "itemRuleOutAsset",
+              "Id": {
+                "name": "itemRuleOutAssetId"
+              },
+              "Signifier": {
+                "name": "itemRuleOutAssetFullName"
+              },
+              "DisplayName": {
+                "name": "itemRuleOutAssetName"
+              },
+              "AssetType": {
+                "name": "itemRuleOutAssetType",
+                "Id": {
+                  "name": "itemRuleOutAssetTypeId"
+                },
+                "Signifier": {
+                  "name": "itemRuleOutAssetTypeName"
+                }
+              }
+            },
+            "Filter": {
+              "Field": {
+                "name": "itemRuleOutAssetTypeId",
+                "operator": "IN",
+                "values": "${assetTypes:dataQualityRule}",
+                "descendants": true
+              }
+            }
+          },
+          {
+            "name": "itemRuleIn",
+            "type": "TARGET",
+            "SourceAsset": {
+              "name": "itemRuleInAsset",
+              "Id": {
+                "name": "itemRuleInAssetId"
+              },
+              "Signifier": {
+                "name": "itemRuleInAssetFullName"
+              },
+              "DisplayName": {
+                "name": "itemRuleInAssetName"
+              },
+              "AssetType": {
+                "name": "itemRuleInAssetType",
+                "Id": {
+                  "name": "itemRuleInAssetTypeId"
+                },
+                "Signifier": {
+                  "name": "itemRuleInAssetTypeName"
+                }
+              }
+            },
+            "Filter": {
+              "Field": {
+                "name": "itemRuleInAssetTypeId",
+                "operator": "IN",
+                "values": "${assetTypes:dataQualityRule}",
+                "descendants": true
+              }
+            }
+          },
+          {
+            "name": "itemContractOut",
+            "type": "SOURCE",
+            "TargetAsset": {
+              "name": "itemContractOutAsset",
+              "Id": {
+                "name": "itemContractOutAssetId"
+              },
+              "Signifier": {
+                "name": "itemContractOutAssetFullName"
+              },
+              "DisplayName": {
+                "name": "itemContractOutAssetName"
+              },
+              "AssetType": {
+                "name": "itemContractOutAssetType",
+                "Id": {
+                  "name": "itemContractOutAssetTypeId"
+                },
+                "Signifier": {
+                  "name": "itemContractOutAssetTypeName"
+                }
+              }
+            },
+            "Filter": {
+              "Field": {
+                "name": "itemContractOutAssetTypeId",
+                "operator": "IN",
+                "values": "${assetTypes:dataContract}",
+                "descendants": true
+              }
+            }
+          },
+          {
+            "name": "itemContractIn",
+            "type": "TARGET",
+            "SourceAsset": {
+              "name": "itemContractInAsset",
+              "Id": {
+                "name": "itemContractInAssetId"
+              },
+              "Signifier": {
+                "name": "itemContractInAssetFullName"
+              },
+              "DisplayName": {
+                "name": "itemContractInAssetName"
+              },
+              "AssetType": {
+                "name": "itemContractInAssetType",
+                "Id": {
+                  "name": "itemContractInAssetTypeId"
+                },
+                "Signifier": {
+                  "name": "itemContractInAssetTypeName"
+                }
+              }
+            },
+            "Filter": {
+              "Field": {
+                "name": "itemContractInAssetTypeId",
+                "operator": "IN",
+                "values": "${assetTypes:dataContract}",
+                "descendants": true
+              }
+            }
+          }
+        ],
+        "Filter": {
+          "AND": [
+            {
+              "Field": {
+                "name": "itemTypeId",
+                "operator": "IN",
+                "values": "${assetTypes:marketplaceItem}",
+                "descendants": true
+              }
+            }
+          ]
+        },
+        "Order": [
+          {
+            "Field": {
+              "name": "itemId",
+              "order": "ASC"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

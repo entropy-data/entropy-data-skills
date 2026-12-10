@@ -1,0 +1,370 @@
+{
+  "ViewConfig": {
+    "displayStart": 0,
+    "displayLength": 500,
+    "Resources": {
+      "Asset": {
+        "name": "column",
+        "Id": {
+          "name": "columnId"
+        },
+        "Signifier": {
+          "name": "columnFullName"
+        },
+        "DisplayName": {
+          "name": "columnName"
+        },
+        "AssetType": {
+          "name": "columnType",
+          "Id": {
+            "name": "columnTypeId"
+          },
+          "Signifier": {
+            "name": "columnTypeName"
+          }
+        },
+        "StringAttribute": [
+          {
+            "name": "columnDescription",
+            "labelId": "${attributeType:description}",
+            "Value": {
+              "name": "columnDescriptionValue"
+            }
+          },
+          {
+            "name": "columnDataType",
+            "labelId": "${attributeType:technicalDataType}",
+            "Value": {
+              "name": "columnDataTypeValue"
+            }
+          }
+        ],
+        "BooleanAttribute": [
+          {
+            "name": "columnPrimaryKey",
+            "labelId": "${attributeType:isPrimaryKey}",
+            "BooleanValue": {
+              "name": "columnPrimaryKeyValue"
+            }
+          },
+          {
+            "name": "columnNullable",
+            "labelId": "${attributeType:isNullable}",
+            "BooleanValue": {
+              "name": "columnNullableValue"
+            }
+          },
+          {
+            "name": "columnPii",
+            "labelId": "${attributeType:pii}",
+            "BooleanValue": {
+              "name": "columnPiiValue"
+            }
+          }
+        ],
+        "NumericAttribute": [
+          {
+            "name": "columnPosition",
+            "labelId": "${attributeType:columnPosition}",
+            "NumericValue": {
+              "name": "columnPositionValue"
+            }
+          }
+        ],
+        "Relation": [
+          {
+            "name": "columnTermOut",
+            "type": "SOURCE",
+            "TargetAsset": {
+              "name": "columnTermOutAsset",
+              "Id": {
+                "name": "columnTermOutAssetId"
+              },
+              "Signifier": {
+                "name": "columnTermOutAssetFullName"
+              },
+              "DisplayName": {
+                "name": "columnTermOutAssetName"
+              },
+              "AssetType": {
+                "name": "columnTermOutAssetType",
+                "Id": {
+                  "name": "columnTermOutAssetTypeId"
+                },
+                "Signifier": {
+                  "name": "columnTermOutAssetTypeName"
+                }
+              }
+            },
+            "Filter": {
+              "Field": {
+                "name": "columnTermOutAssetTypeId",
+                "operator": "IN",
+                "values": "${assetTypes:businessTerm}",
+                "descendants": true
+              }
+            }
+          },
+          {
+            "name": "columnTermIn",
+            "type": "TARGET",
+            "SourceAsset": {
+              "name": "columnTermInAsset",
+              "Id": {
+                "name": "columnTermInAssetId"
+              },
+              "Signifier": {
+                "name": "columnTermInAssetFullName"
+              },
+              "DisplayName": {
+                "name": "columnTermInAssetName"
+              },
+              "AssetType": {
+                "name": "columnTermInAssetType",
+                "Id": {
+                  "name": "columnTermInAssetTypeId"
+                },
+                "Signifier": {
+                  "name": "columnTermInAssetTypeName"
+                }
+              }
+            },
+            "Filter": {
+              "Field": {
+                "name": "columnTermInAssetTypeId",
+                "operator": "IN",
+                "values": "${assetTypes:businessTerm}",
+                "descendants": true
+              }
+            }
+          },
+          {
+            "name": "columnCategoryOut",
+            "type": "SOURCE",
+            "TargetAsset": {
+              "name": "columnCategoryOutAsset",
+              "Id": {
+                "name": "columnCategoryOutAssetId"
+              },
+              "Signifier": {
+                "name": "columnCategoryOutAssetFullName"
+              },
+              "DisplayName": {
+                "name": "columnCategoryOutAssetName"
+              },
+              "AssetType": {
+                "name": "columnCategoryOutAssetType",
+                "Id": {
+                  "name": "columnCategoryOutAssetTypeId"
+                },
+                "Signifier": {
+                  "name": "columnCategoryOutAssetTypeName"
+                }
+              }
+            },
+            "Filter": {
+              "Field": {
+                "name": "columnCategoryOutAssetTypeId",
+                "operator": "IN",
+                "values": "${assetTypes:dataCategory}",
+                "descendants": true
+              }
+            }
+          },
+          {
+            "name": "columnCategoryIn",
+            "type": "TARGET",
+            "SourceAsset": {
+              "name": "columnCategoryInAsset",
+              "Id": {
+                "name": "columnCategoryInAssetId"
+              },
+              "Signifier": {
+                "name": "columnCategoryInAssetFullName"
+              },
+              "DisplayName": {
+                "name": "columnCategoryInAssetName"
+              },
+              "AssetType": {
+                "name": "columnCategoryInAssetType",
+                "Id": {
+                  "name": "columnCategoryInAssetTypeId"
+                },
+                "Signifier": {
+                  "name": "columnCategoryInAssetTypeName"
+                }
+              }
+            },
+            "Filter": {
+              "Field": {
+                "name": "columnCategoryInAssetTypeId",
+                "operator": "IN",
+                "values": "${assetTypes:dataCategory}",
+                "descendants": true
+              }
+            }
+          },
+          {
+            "name": "columnRuleOut",
+            "type": "SOURCE",
+            "TargetAsset": {
+              "name": "columnRuleOutAsset",
+              "Id": {
+                "name": "columnRuleOutAssetId"
+              },
+              "Signifier": {
+                "name": "columnRuleOutAssetFullName"
+              },
+              "DisplayName": {
+                "name": "columnRuleOutAssetName"
+              },
+              "AssetType": {
+                "name": "columnRuleOutAssetType",
+                "Id": {
+                  "name": "columnRuleOutAssetTypeId"
+                },
+                "Signifier": {
+                  "name": "columnRuleOutAssetTypeName"
+                }
+              }
+            },
+            "Filter": {
+              "Field": {
+                "name": "columnRuleOutAssetTypeId",
+                "operator": "IN",
+                "values": "${assetTypes:dataQualityRule}",
+                "descendants": true
+              }
+            }
+          },
+          {
+            "name": "columnRuleIn",
+            "type": "TARGET",
+            "SourceAsset": {
+              "name": "columnRuleInAsset",
+              "Id": {
+                "name": "columnRuleInAssetId"
+              },
+              "Signifier": {
+                "name": "columnRuleInAssetFullName"
+              },
+              "DisplayName": {
+                "name": "columnRuleInAssetName"
+              },
+              "AssetType": {
+                "name": "columnRuleInAssetType",
+                "Id": {
+                  "name": "columnRuleInAssetTypeId"
+                },
+                "Signifier": {
+                  "name": "columnRuleInAssetTypeName"
+                }
+              }
+            },
+            "Filter": {
+              "Field": {
+                "name": "columnRuleInAssetTypeId",
+                "operator": "IN",
+                "values": "${assetTypes:dataQualityRule}",
+                "descendants": true
+              }
+            }
+          },
+          {
+            "name": "columnTableOut",
+            "type": "SOURCE",
+            "TargetAsset": {
+              "name": "columnTableOutAsset",
+              "Id": {
+                "name": "columnTableOutAssetId"
+              },
+              "Signifier": {
+                "name": "columnTableOutAssetFullName"
+              },
+              "DisplayName": {
+                "name": "columnTableOutAssetName"
+              },
+              "AssetType": {
+                "name": "columnTableOutAssetType",
+                "Id": {
+                  "name": "columnTableOutAssetTypeId"
+                },
+                "Signifier": {
+                  "name": "columnTableOutAssetTypeName"
+                }
+              }
+            },
+            "Filter": {
+              "Field": {
+                "name": "columnTableOutAssetTypeId",
+                "operator": "IN",
+                "values": "${assetTypes:table}",
+                "descendants": true
+              }
+            }
+          },
+          {
+            "name": "columnTableIn",
+            "type": "TARGET",
+            "SourceAsset": {
+              "name": "columnTableInAsset",
+              "Id": {
+                "name": "columnTableInAssetId"
+              },
+              "Signifier": {
+                "name": "columnTableInAssetFullName"
+              },
+              "DisplayName": {
+                "name": "columnTableInAssetName"
+              },
+              "AssetType": {
+                "name": "columnTableInAssetType",
+                "Id": {
+                  "name": "columnTableInAssetTypeId"
+                },
+                "Signifier": {
+                  "name": "columnTableInAssetTypeName"
+                }
+              }
+            },
+            "Filter": {
+              "Field": {
+                "name": "columnTableInAssetTypeId",
+                "operator": "IN",
+                "values": "${assetTypes:table}",
+                "descendants": true
+              }
+            }
+          }
+        ],
+        "Filter": {
+          "AND": [
+            {
+              "Field": {
+                "name": "columnTypeId",
+                "operator": "IN",
+                "values": "${assetTypes:column}",
+                "descendants": true
+              }
+            },
+            {
+              "Field": {
+                "name": "columnId",
+                "operator": "IN",
+                "values": "${ids}"
+              }
+            }
+          ]
+        },
+        "Order": [
+          {
+            "Field": {
+              "name": "columnId",
+              "order": "ASC"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

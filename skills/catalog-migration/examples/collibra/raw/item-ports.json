@@ -1,0 +1,66 @@
+{
+ "view": {
+  "port": [
+   {
+    "portId": "a5100000-0000-4000-8000-000000000001",
+    "portFullName": "Customer 360 Snowflake",
+    "portName": "Customer 360 Snowflake",
+    "portType": [
+     {
+      "portTypeId": "0a0a0a0a-0000-4000-8000-000000000007",
+      "portTypeName": "Output Port"
+     }
+    ],
+    "portTableOut": [
+     {
+      "portTableOutAsset": [
+       {
+        "portTableOutAssetId": "a6000000-0000-4000-8000-000000000001",
+        "portTableOutAssetFullName": "DWH>SALES>CUSTOMERS",
+        "portTableOutAssetName": "customers",
+        "portTableOutAssetType": [
+         {
+          "portTableOutAssetTypeId": "00000000-0000-0000-0000-000000031007",
+          "portTableOutAssetTypeName": "Table"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "portTableOutAsset": [
+       {
+        "portTableOutAssetId": "a6000000-0000-4000-8000-000000000002",
+        "portTableOutAssetFullName": "DWH>SALES>ORDERS",
+        "portTableOutAssetName": "orders",
+        "portTableOutAssetType": [
+         {
+          "portTableOutAssetTypeId": "00000000-0000-0000-0000-000000031007",
+          "portTableOutAssetTypeName": "Table"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "portContractIn": [
+     {
+      "portContractInAsset": [
+       {
+        "portContractInAssetId": "a5200000-0000-4000-8000-000000000001",
+        "portContractInAssetFullName": "Customer 360 Contract",
+        "portContractInAssetName": "Customer 360 Contract",
+        "portContractInAssetType": [
+         {
+          "portContractInAssetTypeId": "00000000-0000-0000-0000-000000050003",
+          "portContractInAssetTypeName": "Data Contract"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

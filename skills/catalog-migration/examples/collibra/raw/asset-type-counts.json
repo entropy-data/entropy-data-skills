@@ -1,0 +1,116 @@
+[
+ {
+  "id": "00000000-0000-0000-0000-000000031008",
+  "name": "Column",
+  "count": 48210,
+  "category": "technical"
+ },
+ {
+  "id": "00000000-0000-0000-0000-000000031007",
+  "name": "Table",
+  "count": 2311,
+  "category": "technical"
+ },
+ {
+  "id": "00000000-0000-0000-0000-000000011001",
+  "name": "Business Term",
+  "count": 9,
+  "category": "glossary"
+ },
+ {
+  "id": "0a0a0a0a-0000-4000-8000-000000000001",
+  "name": "Acronym",
+  "count": 1,
+  "category": "glossary"
+ },
+ {
+  "id": "0b0b0b0b-0000-4000-8000-000000000001",
+  "name": "Schema",
+  "count": 64,
+  "category": "technical"
+ },
+ {
+  "id": "0b0b0b0b-0000-4000-8000-000000000002",
+  "name": "Report",
+  "count": 312,
+  "category": "technical"
+ },
+ {
+  "id": "00000000-0000-0000-0000-000000031109",
+  "name": "Data Category",
+  "count": 3,
+  "category": "classification"
+ },
+ {
+  "id": "0a0a0a0a-0000-4000-8000-000000000002",
+  "name": "Policy",
+  "count": 1,
+  "category": "governance"
+ },
+ {
+  "id": "0a0a0a0a-0000-4000-8000-000000000003",
+  "name": "Business Rule",
+  "count": 1,
+  "category": "governance"
+ },
+ {
+  "id": "0a0a0a0a-0000-4000-8000-000000000004",
+  "name": "Data Quality Rule",
+  "count": 3,
+  "category": "quality"
+ },
+ {
+  "id": "0a0a0a0a-0000-4000-8000-000000000005",
+  "name": "Data Quality Dimension",
+  "count": 3,
+  "category": "quality"
+ },
+ {
+  "id": "0a0a0a0a-0000-4000-8000-000000000006",
+  "name": "Data Quality Metric",
+  "count": 1,
+  "category": "quality"
+ },
+ {
+  "id": "00000000-0000-0000-0000-000000050000",
+  "name": "Data Product",
+  "count": 1,
+  "category": "item"
+ },
+ {
+  "id": "0a0a0a0a-0000-4000-8000-000000000008",
+  "name": "Data Set",
+  "count": 1,
+  "category": "item"
+ },
+ {
+  "id": "0a0a0a0a-0000-4000-8000-000000000007",
+  "name": "Output Port",
+  "count": 1,
+  "category": "item"
+ },
+ {
+  "id": "00000000-0000-0000-0000-000000050003",
+  "name": "Data Contract",
+  "count": 1,
+  "category": "item"
+ },
+ {
+  "id": "0b0b0b0b-0000-4000-8000-000000000003",
+  "name": "Business Process",
+  "count": 27,
+  "category": "other"
+ },
+ {
+  "id": "0b0b0b0b-0000-4000-8000-000000000004",
+  "name": "Regulatory Report",
+  "count": 14,
+  "category": "other"
+ },
+ {
+  "id": "0b0b0b0b-0000-4000-8000-000000000005",
+  "name": "KPI",
+  "count": 6,
+  "category": "other"
+ }
+]

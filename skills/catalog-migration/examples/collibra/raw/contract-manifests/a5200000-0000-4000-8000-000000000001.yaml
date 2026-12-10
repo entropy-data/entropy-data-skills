@@ -1,0 +1,36 @@
+apiVersion: v3.0.2
+kind: DataContract
+id: 7f3c2a10-customer-360
+name: Customer 360
+version: 1.2.0
+status: active
+domain: Sales
+dataProduct: Customer 360
+description:
+  purpose: One row per customer with orders and revenue.
+  usage: Customer analytics and churn models.
+  limitations: No prospects. Revenue in EUR only.
+servers:
+  - server: production
+    type: snowflake
+    account: example-account
+    database: DWH
+    schema: SALES
+schema:
+  - name: customers
+    physicalName: CUSTOMERS
+    properties:
+      - name: customer_id
+        logicalType: integer
+        required: true
+        unique: true
+      - name: email
+        logicalType: string
+        quality:
+          - type: sql
+            query: SELECT COUNT(*) FROM CUSTOMERS WHERE EMAIL IS NULL
+            mustBe: 0
+slaProperties:
+  - property: latency
+    value: 1
+    unit: d

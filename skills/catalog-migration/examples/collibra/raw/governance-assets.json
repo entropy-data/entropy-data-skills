@@ -1,0 +1,185 @@
+{
+ "view": {
+  "policy": [
+   {
+    "policyId": "a2000000-0000-4000-8000-000000000001",
+    "policyFullName": "Customer Data Retention Policy",
+    "policyName": "Customer Data Retention Policy",
+    "policyType": [
+     {
+      "policyTypeId": "0a0a0a0a-0000-4000-8000-000000000002",
+      "policyTypeName": "Policy"
+     }
+    ],
+    "policyStatus": [
+     {
+      "policyStatusName": "Approved"
+     }
+    ],
+    "policyDomain": [
+     {
+      "policyDomainId": "d0000000-0000-4000-8000-000000000002",
+      "policyDomainName": "Sales Policies",
+      "policyCommunity": [
+       {
+        "policyCommunityId": "c0000000-0000-4000-8000-000000000002"
+       }
+      ]
+     }
+    ],
+    "policyTag": [
+     {}
+    ],
+    "policyResp": [
+     {
+      "policyRespUser": [
+       {
+        "policyRespUserId": "e0000000-0000-4000-8000-000000000001",
+        "policyRespUserFirstName": "Dana",
+        "policyRespUserLastName": "Lee",
+        "policyRespUserEmail": "dana.lee@example.com"
+       }
+      ],
+      "policyRespGroup": [
+       {}
+      ],
+      "policyRespRole": [
+       {
+        "policyRespRoleName": "Owner"
+       }
+      ]
+     }
+    ],
+    "policyDescription": [
+     {
+      "policyDescriptionValue": "<p>Customer data is kept for <b>36 months</b> after the last order.</p><ol><li>Delete or anonymize records after that.</li><li>Document exceptions in the data catalog.</li></ol>"
+     }
+    ],
+    "policyRule": [
+     {}
+    ],
+    "policyGovernanceOut": [
+     {
+      "policyGovernanceOutAsset": [
+       {
+        "policyGovernanceOutAssetId": "a2000000-0000-4000-8000-000000000002",
+        "policyGovernanceOutAssetFullName": "Customer Email Format",
+        "policyGovernanceOutAssetName": "Customer Email Format",
+        "policyGovernanceOutAssetType": [
+         {
+          "policyGovernanceOutAssetTypeId": "0a0a0a0a-0000-4000-8000-000000000003",
+          "policyGovernanceOutAssetTypeName": "Business Rule"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "policyGovernsOut": [
+     {
+      "policyGovernsOutAsset": [
+       {
+        "policyGovernsOutAssetId": "a1000000-0000-4000-8000-000000000001",
+        "policyGovernsOutAssetFullName": "Customer",
+        "policyGovernsOutAssetName": "Customer",
+        "policyGovernsOutAssetType": [
+         {
+          "policyGovernsOutAssetTypeId": "00000000-0000-0000-0000-000000011001",
+          "policyGovernsOutAssetTypeName": "Business Term"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "policyGovernsOutAsset": [
+       {
+        "policyGovernsOutAssetId": "a5000000-0000-4000-8000-000000000001",
+        "policyGovernsOutAssetFullName": "Customer 360",
+        "policyGovernsOutAssetName": "Customer 360",
+        "policyGovernsOutAssetType": [
+         {
+          "policyGovernsOutAssetTypeId": "00000000-0000-0000-0000-000000050000",
+          "policyGovernsOutAssetTypeName": "Data Product"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "policyId": "a2000000-0000-4000-8000-000000000002",
+    "policyFullName": "Customer Email Format",
+    "policyName": "Customer Email Format",
+    "policyType": [
+     {
+      "policyTypeId": "0a0a0a0a-0000-4000-8000-000000000003",
+      "policyTypeName": "Business Rule"
+     }
+    ],
+    "policyStatus": [
+     {
+      "policyStatusName": "Approved"
+     }
+    ],
+    "policyDomain": [
+     {
+      "policyDomainId": "d0000000-0000-4000-8000-000000000002",
+      "policyDomainName": "Sales Policies",
+      "policyCommunity": [
+       {
+        "policyCommunityId": "c0000000-0000-4000-8000-000000000002"
+       }
+      ]
+     }
+    ],
+    "policyTag": [
+     {}
+    ],
+    "policyResp": [
+     {}
+    ],
+    "policyDescription": [
+     {
+      "policyDescriptionValue": "Email addresses of customers must follow RFC 5322."
+     }
+    ],
+    "policyGovernanceIn": [
+     {
+      "policyGovernanceInAsset": [
+       {
+        "policyGovernanceInAssetId": "a2000000-0000-4000-8000-000000000001",
+        "policyGovernanceInAssetFullName": "Customer Data Retention Policy",
+        "policyGovernanceInAssetName": "Customer Data Retention Policy",
+        "policyGovernanceInAssetType": [
+         {
+          "policyGovernanceInAssetTypeId": "0a0a0a0a-0000-4000-8000-000000000002",
+          "policyGovernanceInAssetTypeName": "Policy"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "policyGovernsOut": [
+     {
+      "policyGovernsOutAsset": [
+       {
+        "policyGovernsOutAssetId": "a7000000-0000-4000-8000-000000000003",
+        "policyGovernsOutAssetFullName": "DWH>SALES>CUSTOMERS>EMAIL",
+        "policyGovernsOutAssetName": "email",
+        "policyGovernsOutAssetType": [
+         {
+          "policyGovernsOutAssetTypeId": "00000000-0000-0000-0000-000000031008",
+          "policyGovernsOutAssetTypeName": "Column"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

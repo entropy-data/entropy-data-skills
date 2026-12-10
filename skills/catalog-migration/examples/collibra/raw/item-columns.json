@@ -1,0 +1,110 @@
+{
+ "view": {
+  "column": [
+   {
+    "columnId": "a7000000-0000-4000-8000-000000000009",
+    "columnFullName": "DWH>WEB>WEB_SESSIONS>SESSION_ID",
+    "columnName": "session_id",
+    "columnType": [
+     {
+      "columnTypeId": "00000000-0000-0000-0000-000000031008",
+      "columnTypeName": "Column"
+     }
+    ],
+    "columnDescription": [
+     {}
+    ],
+    "columnDataType": [
+     {
+      "columnDataTypeValue": "VARCHAR(64)"
+     }
+    ],
+    "columnPrimaryKey": [
+     {
+      "columnPrimaryKeyValue": true
+     }
+    ],
+    "columnNullable": [
+     {
+      "columnNullableValue": false
+     }
+    ],
+    "columnPosition": [
+     {
+      "columnPositionValue": 1
+     }
+    ],
+    "columnTableOut": [
+     {
+      "columnTableOutAsset": [
+       {
+        "columnTableOutAssetId": "a6000000-0000-4000-8000-000000000003",
+        "columnTableOutAssetFullName": "DWH>WEB>WEB_SESSIONS",
+        "columnTableOutAssetName": "web_sessions",
+        "columnTableOutAssetType": [
+         {
+          "columnTableOutAssetTypeId": "00000000-0000-0000-0000-000000031007",
+          "columnTableOutAssetTypeName": "Table"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "columnId": "a7000000-0000-4000-8000-000000000010",
+    "columnFullName": "DWH>WEB>WEB_SESSIONS>STARTED_AT",
+    "columnName": "started_at",
+    "columnType": [
+     {
+      "columnTypeId": "00000000-0000-0000-0000-000000031008",
+      "columnTypeName": "Column"
+     }
+    ],
+    "columnDescription": [
+     {
+      "columnDescriptionValue": "Session start, UTC."
+     }
+    ],
+    "columnDataType": [
+     {
+      "columnDataTypeValue": "TIMESTAMP_NTZ"
+     }
+    ],
+    "columnPrimaryKey": [
+     {
+      "columnPrimaryKeyValue": false
+     }
+    ],
+    "columnNullable": [
+     {
+      "columnNullableValue": false
+     }
+    ],
+    "columnPosition": [
+     {
+      "columnPositionValue": 2
+     }
+    ],
+    "columnTableOut": [
+     {
+      "columnTableOutAsset": [
+       {
+        "columnTableOutAssetId": "a6000000-0000-4000-8000-000000000003",
+        "columnTableOutAssetFullName": "DWH>WEB>WEB_SESSIONS",
+        "columnTableOutAssetName": "web_sessions",
+        "columnTableOutAssetType": [
+         {
+          "columnTableOutAssetTypeId": "00000000-0000-0000-0000-000000031007",
+          "columnTableOutAssetTypeName": "Table"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

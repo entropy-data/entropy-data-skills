@@ -6,13 +6,13 @@
   },
   "metadata": {
     "description": "Coding-agent plugins from Entropy Data.",
-    "version": "0.3.0"
+    "version": "0.3.1"
   },
   "plugins": [
     {
       "name": "entropy-data-skills",
-      "description": "Ready-made analyses for Entropy Data: governance landscape report, governance incident triage, data usage monitor, unmanaged data, semantic namespace review, Insights dashboards and custom metrics, duplicate data products, PII exposure, access review, data product health, contract change review, test failure root cause, data discovery, and data products from assets.",
-      "version": "0.3.0",
+      "description": "Ready-made analyses for Entropy Data: governance landscape report, governance incident triage, data usage monitor, unmanaged data, semantic namespace review, Insights dashboards and custom metrics, duplicate data products, PII exposure, access review, data product health, contract change review, test failure root cause, data discovery, data products from assets, and catalog migration from Collibra.",
+      "version": "0.3.1",
       "source": "."
     }
   ]

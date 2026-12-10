@@ -1,0 +1,9 @@
+{
+ "baseUrl": "https://example.collibra.com",
+ "collectedAt": "2026-12-10T09:00:00+00:00",
+ "scope": {
+  "communities": "all"
+ },
+ "method": "output-module",
+ "warnings": []
+}

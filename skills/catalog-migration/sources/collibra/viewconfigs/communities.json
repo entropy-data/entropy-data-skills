@@ -1,0 +1,67 @@
+{
+  "ViewConfig": {
+    "displayStart": 0,
+    "displayLength": 1000,
+    "Resources": {
+      "Community": {
+        "name": "community",
+        "Id": {
+          "name": "communityId"
+        },
+        "Name": {
+          "name": "communityName"
+        },
+        "Description": {
+          "name": "communityDescription"
+        },
+        "ParentCommunity": {
+          "name": "communityParent",
+          "Id": {
+            "name": "communityParentId"
+          }
+        },
+        "Responsibility": {
+          "name": "communityResp",
+          "User": {
+            "name": "communityRespUser",
+            "Id": {
+              "name": "communityRespUserId"
+            },
+            "FirstName": {
+              "name": "communityRespUserFirstName"
+            },
+            "LastName": {
+              "name": "communityRespUserLastName"
+            },
+            "EmailAddress": {
+              "name": "communityRespUserEmail"
+            }
+          },
+          "Group": {
+            "name": "communityRespGroup",
+            "Id": {
+              "name": "communityRespGroupId"
+            },
+            "GroupName": {
+              "name": "communityRespGroupName"
+            }
+          },
+          "Role": {
+            "name": "communityRespRole",
+            "Signifier": {
+              "name": "communityRespRoleName"
+            }
+          }
+        },
+        "Order": [
+          {
+            "Field": {
+              "name": "communityId",
+              "order": "ASC"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

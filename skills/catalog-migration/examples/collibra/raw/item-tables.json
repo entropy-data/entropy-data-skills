@@ -1,0 +1,469 @@
+{
+ "view": {
+  "table": [
+   {
+    "tableId": "a6000000-0000-4000-8000-000000000001",
+    "tableFullName": "DWH>SALES>CUSTOMERS",
+    "tableName": "customers",
+    "tableType": [
+     {
+      "tableTypeId": "00000000-0000-0000-0000-000000031007",
+      "tableTypeName": "Table"
+     }
+    ],
+    "tableDescription": [
+     {
+      "tableDescriptionValue": "Customer master data, one row per customer."
+     }
+    ],
+    "tableColumnIn": [
+     {
+      "tableColumnInAsset": [
+       {
+        "tableColumnInAssetId": "a7000000-0000-4000-8000-000000000001",
+        "tableColumnInAssetFullName": "DWH>SALES>CUSTOMERS>CUSTOMER_ID",
+        "tableColumnInAssetName": "customer_id",
+        "tableColumnInAssetType": [
+         {
+          "tableColumnInAssetTypeId": "00000000-0000-0000-0000-000000031008",
+          "tableColumnInAssetTypeName": "Column"
+         }
+        ],
+        "tableColumnInAssetDescription": [
+         {
+          "tableColumnInAssetDescriptionValue": "Unique id of the customer."
+         }
+        ],
+        "tableColumnInAssetDataType": [
+         {
+          "tableColumnInAssetDataTypeValue": "NUMBER(38,0)"
+         }
+        ],
+        "tableColumnInAssetPrimaryKey": [
+         {
+          "tableColumnInAssetPrimaryKeyValue": true
+         }
+        ],
+        "tableColumnInAssetNullable": [
+         {
+          "tableColumnInAssetNullableValue": false
+         }
+        ],
+        "tableColumnInAssetPosition": [
+         {
+          "tableColumnInAssetPositionValue": 1
+         }
+        ],
+        "tableColumnInAssetTermOut": [
+         {
+          "tableColumnInAssetTermOutAsset": [
+           {
+            "tableColumnInAssetTermOutAssetId": "a1000000-0000-4000-8000-000000000001",
+            "tableColumnInAssetTermOutAssetFullName": "Customer",
+            "tableColumnInAssetTermOutAssetName": "Customer",
+            "tableColumnInAssetTermOutAssetType": [
+             {
+              "tableColumnInAssetTermOutAssetTypeId": "00000000-0000-0000-0000-000000011001",
+              "tableColumnInAssetTermOutAssetTypeName": "Business Term"
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "tableColumnInAsset": [
+       {
+        "tableColumnInAssetId": "a7000000-0000-4000-8000-000000000002",
+        "tableColumnInAssetFullName": "DWH>SALES>CUSTOMERS>CUSTOMER_NAME",
+        "tableColumnInAssetName": "customer_name",
+        "tableColumnInAssetType": [
+         {
+          "tableColumnInAssetTypeId": "00000000-0000-0000-0000-000000031008",
+          "tableColumnInAssetTypeName": "Column"
+         }
+        ],
+        "tableColumnInAssetDescription": [
+         {}
+        ],
+        "tableColumnInAssetDataType": [
+         {
+          "tableColumnInAssetDataTypeValue": "VARCHAR(200)"
+         }
+        ],
+        "tableColumnInAssetPrimaryKey": [
+         {
+          "tableColumnInAssetPrimaryKeyValue": false
+         }
+        ],
+        "tableColumnInAssetNullable": [
+         {
+          "tableColumnInAssetNullableValue": false
+         }
+        ],
+        "tableColumnInAssetPosition": [
+         {
+          "tableColumnInAssetPositionValue": 2
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "tableColumnInAsset": [
+       {
+        "tableColumnInAssetId": "a7000000-0000-4000-8000-000000000003",
+        "tableColumnInAssetFullName": "DWH>SALES>CUSTOMERS>EMAIL",
+        "tableColumnInAssetName": "email",
+        "tableColumnInAssetType": [
+         {
+          "tableColumnInAssetTypeId": "00000000-0000-0000-0000-000000031008",
+          "tableColumnInAssetTypeName": "Column"
+         }
+        ],
+        "tableColumnInAssetDescription": [
+         {
+          "tableColumnInAssetDescriptionValue": "Primary email address."
+         }
+        ],
+        "tableColumnInAssetDataType": [
+         {
+          "tableColumnInAssetDataTypeValue": "VARCHAR(320)"
+         }
+        ],
+        "tableColumnInAssetPrimaryKey": [
+         {
+          "tableColumnInAssetPrimaryKeyValue": false
+         }
+        ],
+        "tableColumnInAssetNullable": [
+         {
+          "tableColumnInAssetNullableValue": true
+         }
+        ],
+        "tableColumnInAssetPosition": [
+         {
+          "tableColumnInAssetPositionValue": 3
+         }
+        ],
+        "tableColumnInAssetCategoryOut": [
+         {
+          "tableColumnInAssetCategoryOutAsset": [
+           {
+            "tableColumnInAssetCategoryOutAssetId": "a3000000-0000-4000-8000-000000000002",
+            "tableColumnInAssetCategoryOutAssetFullName": "Contact Details",
+            "tableColumnInAssetCategoryOutAssetName": "Contact Details",
+            "tableColumnInAssetCategoryOutAssetType": [
+             {
+              "tableColumnInAssetCategoryOutAssetTypeId": "00000000-0000-0000-0000-000000031109",
+              "tableColumnInAssetCategoryOutAssetTypeName": "Data Category"
+             }
+            ]
+           }
+          ]
+         }
+        ],
+        "tableColumnInAssetRuleIn": [
+         {
+          "tableColumnInAssetRuleInAsset": [
+           {
+            "tableColumnInAssetRuleInAssetId": "a4000000-0000-4000-8000-000000000001",
+            "tableColumnInAssetRuleInAssetFullName": "Customer email is not null",
+            "tableColumnInAssetRuleInAssetName": "Customer email is not null",
+            "tableColumnInAssetRuleInAssetType": [
+             {
+              "tableColumnInAssetRuleInAssetTypeId": "0a0a0a0a-0000-4000-8000-000000000004",
+              "tableColumnInAssetRuleInAssetTypeName": "Data Quality Rule"
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "tableColumnInAsset": [
+       {
+        "tableColumnInAssetId": "a7000000-0000-4000-8000-000000000004",
+        "tableColumnInAssetFullName": "DWH>SALES>CUSTOMERS>CUSTOMER_TYPE",
+        "tableColumnInAssetName": "customer_type",
+        "tableColumnInAssetType": [
+         {
+          "tableColumnInAssetTypeId": "00000000-0000-0000-0000-000000031008",
+          "tableColumnInAssetTypeName": "Column"
+         }
+        ],
+        "tableColumnInAssetDescription": [
+         {
+          "tableColumnInAssetDescriptionValue": "<p>B2B or B2C.</p>"
+         }
+        ],
+        "tableColumnInAssetDataType": [
+         {
+          "tableColumnInAssetDataTypeValue": "VARCHAR(20)"
+         }
+        ],
+        "tableColumnInAssetPrimaryKey": [
+         {
+          "tableColumnInAssetPrimaryKeyValue": false
+         }
+        ],
+        "tableColumnInAssetNullable": [
+         {
+          "tableColumnInAssetNullableValue": false
+         }
+        ],
+        "tableColumnInAssetPosition": [
+         {
+          "tableColumnInAssetPositionValue": 4
+         }
+        ],
+        "tableColumnInAssetTermIn": [
+         {
+          "tableColumnInAssetTermInAsset": [
+           {
+            "tableColumnInAssetTermInAssetId": "a1000000-0000-4000-8000-000000000003",
+            "tableColumnInAssetTermInAssetFullName": "Business Customer",
+            "tableColumnInAssetTermInAssetName": "Business Customer",
+            "tableColumnInAssetTermInAssetType": [
+             {
+              "tableColumnInAssetTermInAssetTypeId": "00000000-0000-0000-0000-000000011001",
+              "tableColumnInAssetTermInAssetTypeName": "Business Term"
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "tableColumnInAssetTermInAsset": [
+           {
+            "tableColumnInAssetTermInAssetId": "a1000000-0000-4000-8000-000000000004",
+            "tableColumnInAssetTermInAssetFullName": "Private Customer",
+            "tableColumnInAssetTermInAssetName": "Private Customer",
+            "tableColumnInAssetTermInAssetType": [
+             {
+              "tableColumnInAssetTermInAssetTypeId": "00000000-0000-0000-0000-000000011001",
+              "tableColumnInAssetTermInAssetTypeName": "Business Term"
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "tableId": "a6000000-0000-4000-8000-000000000002",
+    "tableFullName": "DWH>SALES>ORDERS",
+    "tableName": "orders",
+    "tableType": [
+     {
+      "tableTypeId": "00000000-0000-0000-0000-000000031007",
+      "tableTypeName": "Table"
+     }
+    ],
+    "tableDescription": [
+     {}
+    ],
+    "tableColumnIn": [
+     {
+      "tableColumnInAsset": [
+       {
+        "tableColumnInAssetId": "a7000000-0000-4000-8000-000000000005",
+        "tableColumnInAssetFullName": "DWH>SALES>ORDERS>ORDER_ID",
+        "tableColumnInAssetName": "order_id",
+        "tableColumnInAssetType": [
+         {
+          "tableColumnInAssetTypeId": "00000000-0000-0000-0000-000000031008",
+          "tableColumnInAssetTypeName": "Column"
+         }
+        ],
+        "tableColumnInAssetDescription": [
+         {}
+        ],
+        "tableColumnInAssetDataType": [
+         {
+          "tableColumnInAssetDataTypeValue": "NUMBER(38,0)"
+         }
+        ],
+        "tableColumnInAssetPrimaryKey": [
+         {
+          "tableColumnInAssetPrimaryKeyValue": true
+         }
+        ],
+        "tableColumnInAssetNullable": [
+         {
+          "tableColumnInAssetNullableValue": false
+         }
+        ],
+        "tableColumnInAssetPosition": [
+         {
+          "tableColumnInAssetPositionValue": 1
+         }
+        ],
+        "tableColumnInAssetTermOut": [
+         {
+          "tableColumnInAssetTermOutAsset": [
+           {
+            "tableColumnInAssetTermOutAssetId": "a1000000-0000-4000-8000-000000000005",
+            "tableColumnInAssetTermOutAssetFullName": "Order",
+            "tableColumnInAssetTermOutAssetName": "Order",
+            "tableColumnInAssetTermOutAssetType": [
+             {
+              "tableColumnInAssetTermOutAssetTypeId": "00000000-0000-0000-0000-000000011001",
+              "tableColumnInAssetTermOutAssetTypeName": "Business Term"
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "tableColumnInAsset": [
+       {
+        "tableColumnInAssetId": "a7000000-0000-4000-8000-000000000006",
+        "tableColumnInAssetFullName": "DWH>SALES>ORDERS>CUSTOMER_ID",
+        "tableColumnInAssetName": "customer_id",
+        "tableColumnInAssetType": [
+         {
+          "tableColumnInAssetTypeId": "00000000-0000-0000-0000-000000031008",
+          "tableColumnInAssetTypeName": "Column"
+         }
+        ],
+        "tableColumnInAssetDescription": [
+         {}
+        ],
+        "tableColumnInAssetDataType": [
+         {
+          "tableColumnInAssetDataTypeValue": "NUMBER(38,0)"
+         }
+        ],
+        "tableColumnInAssetPrimaryKey": [
+         {
+          "tableColumnInAssetPrimaryKeyValue": false
+         }
+        ],
+        "tableColumnInAssetNullable": [
+         {
+          "tableColumnInAssetNullableValue": false
+         }
+        ],
+        "tableColumnInAssetPosition": [
+         {
+          "tableColumnInAssetPositionValue": 2
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "tableColumnInAsset": [
+       {
+        "tableColumnInAssetId": "a7000000-0000-4000-8000-000000000007",
+        "tableColumnInAssetFullName": "DWH>SALES>ORDERS>AMOUNT",
+        "tableColumnInAssetName": "amount",
+        "tableColumnInAssetType": [
+         {
+          "tableColumnInAssetTypeId": "00000000-0000-0000-0000-000000031008",
+          "tableColumnInAssetTypeName": "Column"
+         }
+        ],
+        "tableColumnInAssetDescription": [
+         {
+          "tableColumnInAssetDescriptionValue": "Order total in EUR."
+         }
+        ],
+        "tableColumnInAssetDataType": [
+         {
+          "tableColumnInAssetDataTypeValue": "NUMBER(18,2)"
+         }
+        ],
+        "tableColumnInAssetPrimaryKey": [
+         {
+          "tableColumnInAssetPrimaryKeyValue": false
+         }
+        ],
+        "tableColumnInAssetNullable": [
+         {
+          "tableColumnInAssetNullableValue": false
+         }
+        ],
+        "tableColumnInAssetPosition": [
+         {
+          "tableColumnInAssetPositionValue": 3
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "tableColumnInAsset": [
+       {
+        "tableColumnInAssetId": "a7000000-0000-4000-8000-000000000008",
+        "tableColumnInAssetFullName": "DWH>SALES>ORDERS>ORDER_DATE",
+        "tableColumnInAssetName": "order_date",
+        "tableColumnInAssetType": [
+         {
+          "tableColumnInAssetTypeId": "00000000-0000-0000-0000-000000031008",
+          "tableColumnInAssetTypeName": "Column"
+         }
+        ],
+        "tableColumnInAssetDescription": [
+         {}
+        ],
+        "tableColumnInAssetDataType": [
+         {
+          "tableColumnInAssetDataTypeValue": "DATE"
+         }
+        ],
+        "tableColumnInAssetPrimaryKey": [
+         {
+          "tableColumnInAssetPrimaryKeyValue": false
+         }
+        ],
+        "tableColumnInAssetNullable": [
+         {
+          "tableColumnInAssetNullableValue": false
+         }
+        ],
+        "tableColumnInAssetPosition": [
+         {
+          "tableColumnInAssetPositionValue": 4
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "tableRuleIn": [
+     {
+      "tableRuleInAsset": [
+       {
+        "tableRuleInAssetId": "a4000000-0000-4000-8000-000000000002",
+        "tableRuleInAssetFullName": "Order amount is positive",
+        "tableRuleInAssetName": "Order amount is positive",
+        "tableRuleInAssetType": [
+         {
+          "tableRuleInAssetTypeId": "0a0a0a0a-0000-4000-8000-000000000004",
+          "tableRuleInAssetTypeName": "Data Quality Rule"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

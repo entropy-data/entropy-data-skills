@@ -1,0 +1,95 @@
+{
+ "view": {
+  "community": [
+   {
+    "communityId": "c0000000-0000-4000-8000-000000000001",
+    "communityName": "Commercial",
+    "communityDescription": "<p>Everything about selling and serving customers.</p>",
+    "communityResp": [
+     {
+      "communityRespUser": [
+       {
+        "communityRespUserId": "e0000000-0000-4000-8000-000000000001",
+        "communityRespUserFirstName": "Dana",
+        "communityRespUserLastName": "Lee",
+        "communityRespUserEmail": "dana.lee@example.com"
+       }
+      ],
+      "communityRespGroup": [
+       {}
+      ],
+      "communityRespRole": [
+       {
+        "communityRespRoleName": "Owner"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "communityId": "c0000000-0000-4000-8000-000000000002",
+    "communityName": "Sales",
+    "communityDescription": "Sales operations, orders and the customer base.",
+    "communityParent": [
+     {
+      "communityParentId": "c0000000-0000-4000-8000-000000000001"
+     }
+    ],
+    "communityResp": [
+     {
+      "communityRespUser": [
+       {
+        "communityRespUserId": "e0000000-0000-4000-8000-000000000002",
+        "communityRespUserFirstName": "Sam",
+        "communityRespUserLastName": "Ortiz",
+        "communityRespUserEmail": "sam.ortiz@example.com"
+       }
+      ],
+      "communityRespGroup": [
+       {}
+      ],
+      "communityRespRole": [
+       {
+        "communityRespRoleName": "Owner"
+       }
+      ]
+     },
+     {
+      "communityRespUser": [
+       {
+        "communityRespUserId": "e0000000-0000-4000-8000-000000000003",
+        "communityRespUserFirstName": "Kim",
+        "communityRespUserLastName": "Park",
+        "communityRespUserEmail": "kim.park@example.com"
+       }
+      ],
+      "communityRespGroup": [
+       {}
+      ],
+      "communityRespRole": [
+       {
+        "communityRespRoleName": "Business Steward"
+       }
+      ]
+     },
+     {
+      "communityRespUser": [
+       {}
+      ],
+      "communityRespGroup": [
+       {
+        "communityRespGroupId": "f0000000-0000-4000-8000-000000000001",
+        "communityRespGroupName": "Sales Analysts"
+       }
+      ],
+      "communityRespRole": [
+       {
+        "communityRespRoleName": "Stakeholder"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

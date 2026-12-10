@@ -1,0 +1,254 @@
+{
+ "view": {
+  "item": [
+   {
+    "itemId": "a5000000-0000-4000-8000-000000000001",
+    "itemFullName": "Customer 360",
+    "itemName": "Customer 360",
+    "itemType": [
+     {
+      "itemTypeId": "00000000-0000-0000-0000-000000050000",
+      "itemTypeName": "Data Product"
+     }
+    ],
+    "itemStatus": [
+     {
+      "itemStatusName": "Accepted"
+     }
+    ],
+    "itemDomain": [
+     {
+      "itemDomainId": "d0000000-0000-4000-8000-000000000003",
+      "itemDomainName": "Sales Data Products",
+      "itemCommunity": [
+       {
+        "itemCommunityId": "c0000000-0000-4000-8000-000000000002"
+       }
+      ]
+     }
+    ],
+    "itemTag": [
+     {
+      "itemTagName": "marketplace"
+     },
+     {
+      "itemTagName": "certified"
+     }
+    ],
+    "itemResp": [
+     {
+      "itemRespUser": [
+       {
+        "itemRespUserId": "e0000000-0000-4000-8000-000000000002",
+        "itemRespUserFirstName": "Sam",
+        "itemRespUserLastName": "Ortiz",
+        "itemRespUserEmail": "sam.ortiz@example.com"
+       }
+      ],
+      "itemRespGroup": [
+       {}
+      ],
+      "itemRespRole": [
+       {
+        "itemRespRoleName": "Owner"
+       }
+      ]
+     },
+     {
+      "itemRespUser": [
+       {
+        "itemRespUserId": "e0000000-0000-4000-8000-000000000004",
+        "itemRespUserFirstName": "Lee",
+        "itemRespUserLastName": "Chen",
+        "itemRespUserEmail": "lee.chen@example.com"
+       }
+      ],
+      "itemRespGroup": [
+       {}
+      ],
+      "itemRespRole": [
+       {
+        "itemRespRoleName": "Technical Steward"
+       }
+      ]
+     }
+    ],
+    "itemDescription": [
+     {
+      "itemDescriptionValue": "<p>One row per customer with orders and revenue. Refreshed daily at 06:00 UTC.</p>"
+     }
+    ],
+    "itemPortOut": [
+     {
+      "itemPortOutAsset": [
+       {
+        "itemPortOutAssetId": "a5100000-0000-4000-8000-000000000001",
+        "itemPortOutAssetFullName": "Customer 360 Snowflake",
+        "itemPortOutAssetName": "Customer 360 Snowflake",
+        "itemPortOutAssetType": [
+         {
+          "itemPortOutAssetTypeId": "0a0a0a0a-0000-4000-8000-000000000007",
+          "itemPortOutAssetTypeName": "Output Port"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "itemTermOut": [
+     {
+      "itemTermOutAsset": [
+       {
+        "itemTermOutAssetId": "a1000000-0000-4000-8000-000000000001",
+        "itemTermOutAssetFullName": "Customer",
+        "itemTermOutAssetName": "Customer",
+        "itemTermOutAssetType": [
+         {
+          "itemTermOutAssetTypeId": "00000000-0000-0000-0000-000000011001",
+          "itemTermOutAssetTypeName": "Business Term"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "itemTermOutAsset": [
+       {
+        "itemTermOutAssetId": "a1000000-0000-4000-8000-000000000006",
+        "itemTermOutAssetFullName": "Customer Lifetime Value",
+        "itemTermOutAssetName": "Customer Lifetime Value",
+        "itemTermOutAssetType": [
+         {
+          "itemTermOutAssetTypeId": "00000000-0000-0000-0000-000000011001",
+          "itemTermOutAssetTypeName": "Business Term"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "itemPolicyIn": [
+     {
+      "itemPolicyInAsset": [
+       {
+        "itemPolicyInAssetId": "a2000000-0000-4000-8000-000000000001",
+        "itemPolicyInAssetFullName": "Customer Data Retention Policy",
+        "itemPolicyInAssetName": "Customer Data Retention Policy",
+        "itemPolicyInAssetType": [
+         {
+          "itemPolicyInAssetTypeId": "0a0a0a0a-0000-4000-8000-000000000002",
+          "itemPolicyInAssetTypeName": "Policy"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "itemCategoryOut": [
+     {
+      "itemCategoryOutAsset": [
+       {
+        "itemCategoryOutAssetId": "a3000000-0000-4000-8000-000000000003",
+        "itemCategoryOutAssetFullName": "Customer Data",
+        "itemCategoryOutAssetName": "Customer Data",
+        "itemCategoryOutAssetType": [
+         {
+          "itemCategoryOutAssetTypeId": "00000000-0000-0000-0000-000000031109",
+          "itemCategoryOutAssetTypeName": "Data Category"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "itemId": "a5000000-0000-4000-8000-000000000002",
+    "itemFullName": "Web Sessions",
+    "itemName": "Web Sessions",
+    "itemType": [
+     {
+      "itemTypeId": "0a0a0a0a-0000-4000-8000-000000000008",
+      "itemTypeName": "Data Set"
+     }
+    ],
+    "itemStatus": [
+     {
+      "itemStatusName": "Candidate"
+     }
+    ],
+    "itemDomain": [
+     {
+      "itemDomainId": "d0000000-0000-4000-8000-000000000003",
+      "itemDomainName": "Sales Data Products",
+      "itemCommunity": [
+       {
+        "itemCommunityId": "c0000000-0000-4000-8000-000000000002"
+       }
+      ]
+     }
+    ],
+    "itemTag": [
+     {}
+    ],
+    "itemResp": [
+     {
+      "itemRespUser": [
+       {
+        "itemRespUserId": "e0000000-0000-4000-8000-000000000004",
+        "itemRespUserFirstName": "Lee",
+        "itemRespUserLastName": "Chen",
+        "itemRespUserEmail": "lee.chen@example.com"
+       }
+      ],
+      "itemRespGroup": [
+       {}
+      ],
+      "itemRespRole": [
+       {
+        "itemRespRoleName": "Owner"
+       }
+      ]
+     }
+    ],
+    "itemDescription": [
+     {
+      "itemDescriptionValue": "Sessions on the web shop, one row per session."
+     }
+    ],
+    "itemColumnOut": [
+     {
+      "itemColumnOutAsset": [
+       {
+        "itemColumnOutAssetId": "a7000000-0000-4000-8000-000000000009",
+        "itemColumnOutAssetFullName": "DWH>WEB>WEB_SESSIONS>SESSION_ID",
+        "itemColumnOutAssetName": "session_id",
+        "itemColumnOutAssetType": [
+         {
+          "itemColumnOutAssetTypeId": "00000000-0000-0000-0000-000000031008",
+          "itemColumnOutAssetTypeName": "Column"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "itemColumnOutAsset": [
+       {
+        "itemColumnOutAssetId": "a7000000-0000-4000-8000-000000000010",
+        "itemColumnOutAssetFullName": "DWH>WEB>WEB_SESSIONS>STARTED_AT",
+        "itemColumnOutAssetName": "started_at",
+        "itemColumnOutAssetType": [
+         {
+          "itemColumnOutAssetTypeId": "00000000-0000-0000-0000-000000031008",
+          "itemColumnOutAssetTypeName": "Column"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

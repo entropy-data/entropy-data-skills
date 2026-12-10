@@ -1,0 +1,350 @@
+{
+  "ViewConfig": {
+    "displayStart": 0,
+    "displayLength": 500,
+    "Resources": {
+      "Asset": {
+        "name": "rule",
+        "Id": {
+          "name": "ruleId"
+        },
+        "Signifier": {
+          "name": "ruleFullName"
+        },
+        "DisplayName": {
+          "name": "ruleName"
+        },
+        "AssetType": {
+          "name": "ruleType",
+          "Id": {
+            "name": "ruleTypeId"
+          },
+          "Signifier": {
+            "name": "ruleTypeName"
+          }
+        },
+        "Status": {
+          "name": "ruleStatus",
+          "Signifier": {
+            "name": "ruleStatusName"
+          }
+        },
+        "Domain": {
+          "name": "ruleDomain",
+          "Id": {
+            "name": "ruleDomainId"
+          },
+          "Name": {
+            "name": "ruleDomainName"
+          },
+          "Community": {
+            "name": "ruleCommunity",
+            "Id": {
+              "name": "ruleCommunityId"
+            }
+          }
+        },
+        "Tag": {
+          "name": "ruleTag",
+          "Name": {
+            "name": "ruleTagName"
+          }
+        },
+        "Responsibility": {
+          "name": "ruleResp",
+          "User": {
+            "name": "ruleRespUser",
+            "Id": {
+              "name": "ruleRespUserId"
+            },
+            "FirstName": {
+              "name": "ruleRespUserFirstName"
+            },
+            "LastName": {
+              "name": "ruleRespUserLastName"
+            },
+            "EmailAddress": {
+              "name": "ruleRespUserEmail"
+            }
+          },
+          "Group": {
+            "name": "ruleRespGroup",
+            "Id": {
+              "name": "ruleRespGroupId"
+            },
+            "GroupName": {
+              "name": "ruleRespGroupName"
+            }
+          },
+          "Role": {
+            "name": "ruleRespRole",
+            "Signifier": {
+              "name": "ruleRespRoleName"
+            }
+          }
+        },
+        "StringAttribute": [
+          {
+            "name": "ruleDescription",
+            "labelId": "${attributeType:description}",
+            "Value": {
+              "name": "ruleDescriptionValue"
+            }
+          },
+          {
+            "name": "rulePredicate",
+            "labelId": "${attributeType:predicate}",
+            "Value": {
+              "name": "rulePredicateValue"
+            }
+          },
+          {
+            "name": "ruleRule",
+            "labelId": "${attributeType:rule}",
+            "Value": {
+              "name": "ruleRuleValue"
+            }
+          }
+        ],
+        "Relation": [
+          {
+            "name": "ruleDimensionOut",
+            "type": "SOURCE",
+            "TargetAsset": {
+              "name": "ruleDimensionOutAsset",
+              "Id": {
+                "name": "ruleDimensionOutAssetId"
+              },
+              "Signifier": {
+                "name": "ruleDimensionOutAssetFullName"
+              },
+              "DisplayName": {
+                "name": "ruleDimensionOutAssetName"
+              },
+              "AssetType": {
+                "name": "ruleDimensionOutAssetType",
+                "Id": {
+                  "name": "ruleDimensionOutAssetTypeId"
+                },
+                "Signifier": {
+                  "name": "ruleDimensionOutAssetTypeName"
+                }
+              }
+            },
+            "Filter": {
+              "Field": {
+                "name": "ruleDimensionOutAssetTypeId",
+                "operator": "IN",
+                "values": "${assetTypes:dataQualityDimension}",
+                "descendants": true
+              }
+            }
+          },
+          {
+            "name": "ruleDimensionIn",
+            "type": "TARGET",
+            "SourceAsset": {
+              "name": "ruleDimensionInAsset",
+              "Id": {
+                "name": "ruleDimensionInAssetId"
+              },
+              "Signifier": {
+                "name": "ruleDimensionInAssetFullName"
+              },
+              "DisplayName": {
+                "name": "ruleDimensionInAssetName"
+              },
+              "AssetType": {
+                "name": "ruleDimensionInAssetType",
+                "Id": {
+                  "name": "ruleDimensionInAssetTypeId"
+                },
+                "Signifier": {
+                  "name": "ruleDimensionInAssetTypeName"
+                }
+              }
+            },
+            "Filter": {
+              "Field": {
+                "name": "ruleDimensionInAssetTypeId",
+                "operator": "IN",
+                "values": "${assetTypes:dataQualityDimension}",
+                "descendants": true
+              }
+            }
+          },
+          {
+            "name": "ruleTargetOut",
+            "type": "SOURCE",
+            "TargetAsset": {
+              "name": "ruleTargetOutAsset",
+              "Id": {
+                "name": "ruleTargetOutAssetId"
+              },
+              "Signifier": {
+                "name": "ruleTargetOutAssetFullName"
+              },
+              "DisplayName": {
+                "name": "ruleTargetOutAssetName"
+              },
+              "AssetType": {
+                "name": "ruleTargetOutAssetType",
+                "Id": {
+                  "name": "ruleTargetOutAssetTypeId"
+                },
+                "Signifier": {
+                  "name": "ruleTargetOutAssetTypeName"
+                }
+              }
+            },
+            "Filter": {
+              "Field": {
+                "name": "ruleTargetOutAssetTypeId",
+                "operator": "IN",
+                "values": "${assetTypes:ruleTarget}",
+                "descendants": true
+              }
+            }
+          },
+          {
+            "name": "ruleTargetIn",
+            "type": "TARGET",
+            "SourceAsset": {
+              "name": "ruleTargetInAsset",
+              "Id": {
+                "name": "ruleTargetInAssetId"
+              },
+              "Signifier": {
+                "name": "ruleTargetInAssetFullName"
+              },
+              "DisplayName": {
+                "name": "ruleTargetInAssetName"
+              },
+              "AssetType": {
+                "name": "ruleTargetInAssetType",
+                "Id": {
+                  "name": "ruleTargetInAssetTypeId"
+                },
+                "Signifier": {
+                  "name": "ruleTargetInAssetTypeName"
+                }
+              }
+            },
+            "Filter": {
+              "Field": {
+                "name": "ruleTargetInAssetTypeId",
+                "operator": "IN",
+                "values": "${assetTypes:ruleTarget}",
+                "descendants": true
+              }
+            }
+          },
+          {
+            "name": "ruleMetricOut",
+            "type": "SOURCE",
+            "TargetAsset": {
+              "name": "ruleMetricOutAsset",
+              "Id": {
+                "name": "ruleMetricOutAssetId"
+              },
+              "Signifier": {
+                "name": "ruleMetricOutAssetFullName"
+              },
+              "DisplayName": {
+                "name": "ruleMetricOutAssetName"
+              },
+              "AssetType": {
+                "name": "ruleMetricOutAssetType",
+                "Id": {
+                  "name": "ruleMetricOutAssetTypeId"
+                },
+                "Signifier": {
+                  "name": "ruleMetricOutAssetTypeName"
+                }
+              },
+              "NumericAttribute": [
+                {
+                  "name": "ruleMetricOutAssetThreshold",
+                  "labelId": "${attributeType:threshold}",
+                  "NumericValue": {
+                    "name": "ruleMetricOutAssetThresholdValue"
+                  }
+                }
+              ]
+            },
+            "Filter": {
+              "Field": {
+                "name": "ruleMetricOutAssetTypeId",
+                "operator": "IN",
+                "values": "${assetTypes:dataQualityMetric}",
+                "descendants": true
+              }
+            }
+          },
+          {
+            "name": "ruleMetricIn",
+            "type": "TARGET",
+            "SourceAsset": {
+              "name": "ruleMetricInAsset",
+              "Id": {
+                "name": "ruleMetricInAssetId"
+              },
+              "Signifier": {
+                "name": "ruleMetricInAssetFullName"
+              },
+              "DisplayName": {
+                "name": "ruleMetricInAssetName"
+              },
+              "AssetType": {
+                "name": "ruleMetricInAssetType",
+                "Id": {
+                  "name": "ruleMetricInAssetTypeId"
+                },
+                "Signifier": {
+                  "name": "ruleMetricInAssetTypeName"
+                }
+              },
+              "NumericAttribute": [
+                {
+                  "name": "ruleMetricInAssetThreshold",
+                  "labelId": "${attributeType:threshold}",
+                  "NumericValue": {
+                    "name": "ruleMetricInAssetThresholdValue"
+                  }
+                }
+              ]
+            },
+            "Filter": {
+              "Field": {
+                "name": "ruleMetricInAssetTypeId",
+                "operator": "IN",
+                "values": "${assetTypes:dataQualityMetric}",
+                "descendants": true
+              }
+            }
+          }
+        ],
+        "Filter": {
+          "AND": [
+            {
+              "Field": {
+                "name": "ruleTypeId",
+                "operator": "IN",
+                "values": "${assetTypes:dataQualityRule}",
+                "descendants": true
+              }
+            }
+          ]
+        },
+        "Order": [
+          {
+            "Field": {
+              "name": "ruleId",
+              "order": "ASC"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

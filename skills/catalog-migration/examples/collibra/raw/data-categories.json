@@ -1,0 +1,137 @@
+{
+ "view": {
+  "category": [
+   {
+    "categoryId": "a3000000-0000-4000-8000-000000000001",
+    "categoryFullName": "Personal Data",
+    "categoryName": "Personal Data",
+    "categoryType": [
+     {
+      "categoryTypeId": "00000000-0000-0000-0000-000000031109",
+      "categoryTypeName": "Data Category"
+     }
+    ],
+    "categoryStatus": [
+     {
+      "categoryStatusName": "Accepted"
+     }
+    ],
+    "categoryDomain": [
+     {
+      "categoryDomainId": "d0000000-0000-4000-8000-000000000006",
+      "categoryDomainName": "Data Categories",
+      "categoryCommunity": [
+       {
+        "categoryCommunityId": "c0000000-0000-4000-8000-000000000001"
+       }
+      ]
+     }
+    ],
+    "categoryTag": [
+     {}
+    ],
+    "categoryResp": [
+     {}
+    ],
+    "categoryDefinition": [
+     {
+      "categoryDefinitionValue": "Information that relates to an identified or identifiable natural person."
+     }
+    ]
+   },
+   {
+    "categoryId": "a3000000-0000-4000-8000-000000000002",
+    "categoryFullName": "Contact Details",
+    "categoryName": "Contact Details",
+    "categoryType": [
+     {
+      "categoryTypeId": "00000000-0000-0000-0000-000000031109",
+      "categoryTypeName": "Data Category"
+     }
+    ],
+    "categoryStatus": [
+     {
+      "categoryStatusName": "Accepted"
+     }
+    ],
+    "categoryDomain": [
+     {
+      "categoryDomainId": "d0000000-0000-4000-8000-000000000006",
+      "categoryDomainName": "Data Categories",
+      "categoryCommunity": [
+       {
+        "categoryCommunityId": "c0000000-0000-4000-8000-000000000001"
+       }
+      ]
+     }
+    ],
+    "categoryTag": [
+     {}
+    ],
+    "categoryResp": [
+     {}
+    ],
+    "categoryDefinition": [
+     {
+      "categoryDefinitionValue": "Data used to contact a person: email, phone, postal address."
+     }
+    ],
+    "categoryGroupsIn": [
+     {
+      "categoryGroupsInAsset": [
+       {
+        "categoryGroupsInAssetId": "a3000000-0000-4000-8000-000000000001",
+        "categoryGroupsInAssetFullName": "Personal Data",
+        "categoryGroupsInAssetName": "Personal Data",
+        "categoryGroupsInAssetType": [
+         {
+          "categoryGroupsInAssetTypeId": "00000000-0000-0000-0000-000000031109",
+          "categoryGroupsInAssetTypeName": "Data Category"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "categoryId": "a3000000-0000-4000-8000-000000000003",
+    "categoryFullName": "Customer Data",
+    "categoryName": "Customer Data",
+    "categoryType": [
+     {
+      "categoryTypeId": "00000000-0000-0000-0000-000000031109",
+      "categoryTypeName": "Data Category"
+     }
+    ],
+    "categoryStatus": [
+     {
+      "categoryStatusName": "Accepted"
+     }
+    ],
+    "categoryDomain": [
+     {
+      "categoryDomainId": "d0000000-0000-4000-8000-000000000006",
+      "categoryDomainName": "Data Categories",
+      "categoryCommunity": [
+       {
+        "categoryCommunityId": "c0000000-0000-4000-8000-000000000001"
+       }
+      ]
+     }
+    ],
+    "categoryTag": [
+     {}
+    ],
+    "categoryResp": [
+     {}
+    ],
+    "categoryDefinition": [
+     {
+      "categoryDefinitionValue": "Data about customers and their relationship with us."
+     }
+    ]
+   }
+  ]
+ }
+}

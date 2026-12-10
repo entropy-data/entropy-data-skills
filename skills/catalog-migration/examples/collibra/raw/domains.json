@@ -1,0 +1,167 @@
+{
+ "view": {
+  "domain": [
+   {
+    "domainId": "d0000000-0000-4000-8000-000000000001",
+    "domainName": "Sales Glossary",
+    "domainDomainType": [
+     {
+      "domainDomainTypeName": "Glossary"
+     }
+    ],
+    "domainCommunity": [
+     {
+      "domainCommunityId": "c0000000-0000-4000-8000-000000000002"
+     }
+    ],
+    "domainResp": [
+     {
+      "domainRespUser": [
+       {
+        "domainRespUserId": "e0000000-0000-4000-8000-000000000003",
+        "domainRespUserFirstName": "Kim",
+        "domainRespUserLastName": "Park",
+        "domainRespUserEmail": "kim.park@example.com"
+       }
+      ],
+      "domainRespGroup": [
+       {}
+      ],
+      "domainRespRole": [
+       {
+        "domainRespRoleName": "Business Steward"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "domainId": "d0000000-0000-4000-8000-000000000002",
+    "domainName": "Sales Policies",
+    "domainDomainType": [
+     {
+      "domainDomainTypeName": "Governance Asset Domain"
+     }
+    ],
+    "domainCommunity": [
+     {
+      "domainCommunityId": "c0000000-0000-4000-8000-000000000002"
+     }
+    ]
+   },
+   {
+    "domainId": "d0000000-0000-4000-8000-000000000003",
+    "domainName": "Sales Data Products",
+    "domainDomainType": [
+     {
+      "domainDomainTypeName": "Data Product Domain"
+     }
+    ],
+    "domainCommunity": [
+     {
+      "domainCommunityId": "c0000000-0000-4000-8000-000000000002"
+     }
+    ],
+    "domainResp": [
+     {
+      "domainRespUser": [
+       {
+        "domainRespUserId": "e0000000-0000-4000-8000-000000000004",
+        "domainRespUserFirstName": "Lee",
+        "domainRespUserLastName": "Chen",
+        "domainRespUserEmail": "lee.chen@example.com"
+       }
+      ],
+      "domainRespGroup": [
+       {}
+      ],
+      "domainRespRole": [
+       {
+        "domainRespRoleName": "Technical Steward"
+       }
+      ]
+     },
+     {
+      "domainRespUser": [
+       {
+        "domainRespUserId": "e0000000-0000-4000-8000-000000000005",
+        "domainRespUserFirstName": "Ana",
+        "domainRespUserLastName": "Weber"
+       }
+      ],
+      "domainRespGroup": [
+       {}
+      ],
+      "domainRespRole": [
+       {
+        "domainRespRoleName": "Subject Matter Expert"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "domainId": "d0000000-0000-4000-8000-000000000004",
+    "domainName": "Sales Warehouse",
+    "domainDomainType": [
+     {
+      "domainDomainTypeName": "Physical Data Dictionary"
+     }
+    ],
+    "domainCommunity": [
+     {
+      "domainCommunityId": "c0000000-0000-4000-8000-000000000002"
+     }
+    ]
+   },
+   {
+    "domainId": "d0000000-0000-4000-8000-000000000005",
+    "domainName": "Sales Data Quality",
+    "domainDomainType": [
+     {
+      "domainDomainTypeName": "Rulebook"
+     }
+    ],
+    "domainCommunity": [
+     {
+      "domainCommunityId": "c0000000-0000-4000-8000-000000000002"
+     }
+    ]
+   },
+   {
+    "domainId": "d0000000-0000-4000-8000-000000000006",
+    "domainName": "Data Categories",
+    "domainDomainType": [
+     {
+      "domainDomainTypeName": "Business Dimensions"
+     }
+    ],
+    "domainCommunity": [
+     {
+      "domainCommunityId": "c0000000-0000-4000-8000-000000000001"
+     }
+    ],
+    "domainResp": [
+     {
+      "domainRespUser": [
+       {
+        "domainRespUserId": "e0000000-0000-4000-8000-000000000001",
+        "domainRespUserFirstName": "Dana",
+        "domainRespUserLastName": "Lee",
+        "domainRespUserEmail": "dana.lee@example.com"
+       }
+      ],
+      "domainRespGroup": [
+       {}
+      ],
+      "domainRespRole": [
+       {
+        "domainRespRoleName": "Data Category Manager"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

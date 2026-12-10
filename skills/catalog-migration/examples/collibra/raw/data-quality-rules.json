@@ -1,0 +1,271 @@
+{
+ "view": {
+  "rule": [
+   {
+    "ruleId": "a4000000-0000-4000-8000-000000000001",
+    "ruleFullName": "Customer email is not null",
+    "ruleName": "Customer email is not null",
+    "ruleType": [
+     {
+      "ruleTypeId": "0a0a0a0a-0000-4000-8000-000000000004",
+      "ruleTypeName": "Data Quality Rule"
+     }
+    ],
+    "ruleStatus": [
+     {
+      "ruleStatusName": "Accepted"
+     }
+    ],
+    "ruleDomain": [
+     {
+      "ruleDomainId": "d0000000-0000-4000-8000-000000000005",
+      "ruleDomainName": "Sales Data Quality",
+      "ruleCommunity": [
+       {
+        "ruleCommunityId": "c0000000-0000-4000-8000-000000000002"
+       }
+      ]
+     }
+    ],
+    "ruleTag": [
+     {}
+    ],
+    "ruleResp": [
+     {
+      "ruleRespUser": [
+       {
+        "ruleRespUserId": "e0000000-0000-4000-8000-000000000003",
+        "ruleRespUserFirstName": "Kim",
+        "ruleRespUserLastName": "Park",
+        "ruleRespUserEmail": "kim.park@example.com"
+       }
+      ],
+      "ruleRespGroup": [
+       {}
+      ],
+      "ruleRespRole": [
+       {
+        "ruleRespRoleName": "Business Steward"
+       }
+      ]
+     }
+    ],
+    "ruleDescription": [
+     {
+      "ruleDescriptionValue": "Every customer needs an email address for invoicing."
+     }
+    ],
+    "rulePredicate": [
+     {
+      "rulePredicateValue": "SELECT COUNT(*) FROM DWH.SALES.CUSTOMERS WHERE EMAIL IS NULL"
+     }
+    ],
+    "ruleDimensionOut": [
+     {
+      "ruleDimensionOutAsset": [
+       {
+        "ruleDimensionOutAssetId": "a4100000-0000-4000-8000-000000000001",
+        "ruleDimensionOutAssetFullName": "Completeness",
+        "ruleDimensionOutAssetName": "Completeness",
+        "ruleDimensionOutAssetType": [
+         {
+          "ruleDimensionOutAssetTypeId": "0a0a0a0a-0000-4000-8000-000000000005",
+          "ruleDimensionOutAssetTypeName": "Data Quality Dimension"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "ruleTargetOut": [
+     {
+      "ruleTargetOutAsset": [
+       {
+        "ruleTargetOutAssetId": "a7000000-0000-4000-8000-000000000003",
+        "ruleTargetOutAssetFullName": "DWH>SALES>CUSTOMERS>EMAIL",
+        "ruleTargetOutAssetName": "email",
+        "ruleTargetOutAssetType": [
+         {
+          "ruleTargetOutAssetTypeId": "00000000-0000-0000-0000-000000031008",
+          "ruleTargetOutAssetTypeName": "Column"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "ruleMetricIn": [
+     {
+      "ruleMetricInAsset": [
+       {
+        "ruleMetricInAssetId": "a4200000-0000-4000-8000-000000000001",
+        "ruleMetricInAssetFullName": "Customer email completeness",
+        "ruleMetricInAssetName": "Customer email completeness",
+        "ruleMetricInAssetType": [
+         {
+          "ruleMetricInAssetTypeId": "0a0a0a0a-0000-4000-8000-000000000006",
+          "ruleMetricInAssetTypeName": "Data Quality Metric"
+         }
+        ],
+        "ruleMetricInAssetThreshold": [
+         {
+          "ruleMetricInAssetThresholdValue": 0
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ruleId": "a4000000-0000-4000-8000-000000000002",
+    "ruleFullName": "Order amount is positive",
+    "ruleName": "Order amount is positive",
+    "ruleType": [
+     {
+      "ruleTypeId": "0a0a0a0a-0000-4000-8000-000000000004",
+      "ruleTypeName": "Data Quality Rule"
+     }
+    ],
+    "ruleStatus": [
+     {
+      "ruleStatusName": "Accepted"
+     }
+    ],
+    "ruleDomain": [
+     {
+      "ruleDomainId": "d0000000-0000-4000-8000-000000000005",
+      "ruleDomainName": "Sales Data Quality",
+      "ruleCommunity": [
+       {
+        "ruleCommunityId": "c0000000-0000-4000-8000-000000000002"
+       }
+      ]
+     }
+    ],
+    "ruleTag": [
+     {}
+    ],
+    "ruleResp": [
+     {}
+    ],
+    "ruleDescription": [
+     {
+      "ruleDescriptionValue": "Order amounts are positive. Credit notes live in their own table."
+     }
+    ],
+    "rulePredicate": [
+     {
+      "rulePredicateValue": "SELECT COUNT(*) FROM DWH.SALES.ORDERS WHERE AMOUNT <= 0"
+     }
+    ],
+    "ruleDimensionOut": [
+     {
+      "ruleDimensionOutAsset": [
+       {
+        "ruleDimensionOutAssetId": "a4100000-0000-4000-8000-000000000002",
+        "ruleDimensionOutAssetFullName": "Validity",
+        "ruleDimensionOutAssetName": "Validity",
+        "ruleDimensionOutAssetType": [
+         {
+          "ruleDimensionOutAssetTypeId": "0a0a0a0a-0000-4000-8000-000000000005",
+          "ruleDimensionOutAssetTypeName": "Data Quality Dimension"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "ruleTargetOut": [
+     {
+      "ruleTargetOutAsset": [
+       {
+        "ruleTargetOutAssetId": "a6000000-0000-4000-8000-000000000002",
+        "ruleTargetOutAssetFullName": "DWH>SALES>ORDERS",
+        "ruleTargetOutAssetName": "orders",
+        "ruleTargetOutAssetType": [
+         {
+          "ruleTargetOutAssetTypeId": "00000000-0000-0000-0000-000000031007",
+          "ruleTargetOutAssetTypeName": "Table"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ruleId": "a4000000-0000-4000-8000-000000000003",
+    "ruleFullName": "No duplicate session ids",
+    "ruleName": "No duplicate session ids",
+    "ruleType": [
+     {
+      "ruleTypeId": "0a0a0a0a-0000-4000-8000-000000000004",
+      "ruleTypeName": "Data Quality Rule"
+     }
+    ],
+    "ruleStatus": [
+     {
+      "ruleStatusName": "Candidate"
+     }
+    ],
+    "ruleDomain": [
+     {
+      "ruleDomainId": "d0000000-0000-4000-8000-000000000005",
+      "ruleDomainName": "Sales Data Quality",
+      "ruleCommunity": [
+       {
+        "ruleCommunityId": "c0000000-0000-4000-8000-000000000002"
+       }
+      ]
+     }
+    ],
+    "ruleTag": [
+     {}
+    ],
+    "ruleResp": [
+     {}
+    ],
+    "ruleRule": [
+     {
+      "ruleRuleValue": "Session ids are unique per day."
+     }
+    ],
+    "ruleDimensionOut": [
+     {
+      "ruleDimensionOutAsset": [
+       {
+        "ruleDimensionOutAssetId": "a4100000-0000-4000-8000-000000000003",
+        "ruleDimensionOutAssetFullName": "Uniqueness",
+        "ruleDimensionOutAssetName": "Uniqueness",
+        "ruleDimensionOutAssetType": [
+         {
+          "ruleDimensionOutAssetTypeId": "0a0a0a0a-0000-4000-8000-000000000005",
+          "ruleDimensionOutAssetTypeName": "Data Quality Dimension"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "ruleTargetOut": [
+     {
+      "ruleTargetOutAsset": [
+       {
+        "ruleTargetOutAssetId": "a7000000-0000-4000-8000-000000000009",
+        "ruleTargetOutAssetFullName": "DWH>WEB>WEB_SESSIONS>SESSION_ID",
+        "ruleTargetOutAssetName": "session_id",
+        "ruleTargetOutAssetType": [
+         {
+          "ruleTargetOutAssetTypeId": "00000000-0000-0000-0000-000000031008",
+          "ruleTargetOutAssetTypeName": "Column"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

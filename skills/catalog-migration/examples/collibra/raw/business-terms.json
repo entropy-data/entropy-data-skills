@@ -1,0 +1,712 @@
+{
+ "view": {
+  "term": [
+   {
+    "termId": "a1000000-0000-4000-8000-000000000001",
+    "termFullName": "Customer",
+    "termName": "Customer",
+    "termType": [
+     {
+      "termTypeId": "00000000-0000-0000-0000-000000011001",
+      "termTypeName": "Business Term"
+     }
+    ],
+    "termStatus": [
+     {
+      "termStatusName": "Accepted"
+     }
+    ],
+    "termDomain": [
+     {
+      "termDomainId": "d0000000-0000-4000-8000-000000000001",
+      "termDomainName": "Sales Glossary",
+      "termCommunity": [
+       {
+        "termCommunityId": "c0000000-0000-4000-8000-000000000002"
+       }
+      ]
+     }
+    ],
+    "termTag": [
+     {
+      "termTagName": "core"
+     }
+    ],
+    "termResp": [
+     {
+      "termRespUser": [
+       {
+        "termRespUserId": "e0000000-0000-4000-8000-000000000003",
+        "termRespUserFirstName": "Kim",
+        "termRespUserLastName": "Park",
+        "termRespUserEmail": "kim.park@example.com"
+       }
+      ],
+      "termRespGroup": [
+       {}
+      ],
+      "termRespRole": [
+       {
+        "termRespRoleName": "Business Steward"
+       }
+      ]
+     }
+    ],
+    "termDefinition": [
+     {
+      "termDefinitionValue": "A person or organization that has bought at least one product from us in the last 36 months."
+     }
+    ],
+    "termDescription": [
+     {
+      "termDescriptionValue": "<p>Includes <b>business</b> and <b>private</b> customers.</p><p>Prospects are not customers.</p>"
+     }
+    ],
+    "termExample": [
+     {
+      "termExampleValue": "ACME Ltd., Jane Doe"
+     }
+    ],
+    "termNote": [
+     {}
+    ],
+    "termSynonymOut": [
+     {
+      "termSynonymOutAsset": [
+       {
+        "termSynonymOutAssetId": "a1000000-0000-4000-8000-000000000002",
+        "termSynonymOutAssetFullName": "Client",
+        "termSynonymOutAssetName": "Client",
+        "termSynonymOutAssetType": [
+         {
+          "termSynonymOutAssetTypeId": "00000000-0000-0000-0000-000000011001",
+          "termSynonymOutAssetTypeName": "Business Term"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "termGroupsOut": [
+     {
+      "termGroupsOutAsset": [
+       {
+        "termGroupsOutAssetId": "a1000000-0000-4000-8000-000000000003",
+        "termGroupsOutAssetFullName": "Business Customer",
+        "termGroupsOutAssetName": "Business Customer",
+        "termGroupsOutAssetType": [
+         {
+          "termGroupsOutAssetTypeId": "00000000-0000-0000-0000-000000011001",
+          "termGroupsOutAssetTypeName": "Business Term"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "termGroupsOutAsset": [
+       {
+        "termGroupsOutAssetId": "a1000000-0000-4000-8000-000000000004",
+        "termGroupsOutAssetFullName": "Private Customer",
+        "termGroupsOutAssetName": "Private Customer",
+        "termGroupsOutAssetType": [
+         {
+          "termGroupsOutAssetTypeId": "00000000-0000-0000-0000-000000011001",
+          "termGroupsOutAssetTypeName": "Business Term"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "termRelatedOut": [
+     {
+      "termRelatedOutAsset": [
+       {
+        "termRelatedOutAssetId": "a1000000-0000-4000-8000-000000000005",
+        "termRelatedOutAssetFullName": "Order",
+        "termRelatedOutAssetName": "Order",
+        "termRelatedOutAssetType": [
+         {
+          "termRelatedOutAssetTypeId": "00000000-0000-0000-0000-000000011001",
+          "termRelatedOutAssetTypeName": "Business Term"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "termCategoryOut": [
+     {
+      "termCategoryOutAsset": [
+       {
+        "termCategoryOutAssetId": "a3000000-0000-4000-8000-000000000003",
+        "termCategoryOutAssetFullName": "Customer Data",
+        "termCategoryOutAssetName": "Customer Data",
+        "termCategoryOutAssetType": [
+         {
+          "termCategoryOutAssetTypeId": "00000000-0000-0000-0000-000000031109",
+          "termCategoryOutAssetTypeName": "Data Category"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "termId": "a1000000-0000-4000-8000-000000000002",
+    "termFullName": "Client",
+    "termName": "Client",
+    "termType": [
+     {
+      "termTypeId": "00000000-0000-0000-0000-000000011001",
+      "termTypeName": "Business Term"
+     }
+    ],
+    "termStatus": [
+     {
+      "termStatusName": "Candidate"
+     }
+    ],
+    "termDomain": [
+     {
+      "termDomainId": "d0000000-0000-4000-8000-000000000001",
+      "termDomainName": "Sales Glossary",
+      "termCommunity": [
+       {
+        "termCommunityId": "c0000000-0000-4000-8000-000000000002"
+       }
+      ]
+     }
+    ],
+    "termTag": [
+     {}
+    ],
+    "termResp": [
+     {}
+    ],
+    "termSynonymIn": [
+     {
+      "termSynonymInAsset": [
+       {
+        "termSynonymInAssetId": "a1000000-0000-4000-8000-000000000001",
+        "termSynonymInAssetFullName": "Customer",
+        "termSynonymInAssetName": "Customer",
+        "termSynonymInAssetType": [
+         {
+          "termSynonymInAssetTypeId": "00000000-0000-0000-0000-000000011001",
+          "termSynonymInAssetTypeName": "Business Term"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "termId": "a1000000-0000-4000-8000-000000000003",
+    "termFullName": "Business Customer",
+    "termName": "Business Customer",
+    "termType": [
+     {
+      "termTypeId": "00000000-0000-0000-0000-000000011001",
+      "termTypeName": "Business Term"
+     }
+    ],
+    "termStatus": [
+     {
+      "termStatusName": "Accepted"
+     }
+    ],
+    "termDomain": [
+     {
+      "termDomainId": "d0000000-0000-4000-8000-000000000001",
+      "termDomainName": "Sales Glossary",
+      "termCommunity": [
+       {
+        "termCommunityId": "c0000000-0000-4000-8000-000000000002"
+       }
+      ]
+     }
+    ],
+    "termTag": [
+     {}
+    ],
+    "termResp": [
+     {}
+    ],
+    "termDefinition": [
+     {
+      "termDefinitionValue": "A customer that is a registered company."
+     }
+    ],
+    "termGroupsIn": [
+     {
+      "termGroupsInAsset": [
+       {
+        "termGroupsInAssetId": "a1000000-0000-4000-8000-000000000001",
+        "termGroupsInAssetFullName": "Customer",
+        "termGroupsInAssetName": "Customer",
+        "termGroupsInAssetType": [
+         {
+          "termGroupsInAssetTypeId": "00000000-0000-0000-0000-000000011001",
+          "termGroupsInAssetTypeName": "Business Term"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "termId": "a1000000-0000-4000-8000-000000000004",
+    "termFullName": "Private Customer",
+    "termName": "Private Customer",
+    "termType": [
+     {
+      "termTypeId": "00000000-0000-0000-0000-000000011001",
+      "termTypeName": "Business Term"
+     }
+    ],
+    "termStatus": [
+     {
+      "termStatusName": "Accepted"
+     }
+    ],
+    "termDomain": [
+     {
+      "termDomainId": "d0000000-0000-4000-8000-000000000001",
+      "termDomainName": "Sales Glossary",
+      "termCommunity": [
+       {
+        "termCommunityId": "c0000000-0000-4000-8000-000000000002"
+       }
+      ]
+     }
+    ],
+    "termTag": [
+     {}
+    ],
+    "termResp": [
+     {}
+    ],
+    "termDefinition": [
+     {
+      "termDefinitionValue": "A customer that is a natural person."
+     }
+    ],
+    "termGroupsIn": [
+     {
+      "termGroupsInAsset": [
+       {
+        "termGroupsInAssetId": "a1000000-0000-4000-8000-000000000001",
+        "termGroupsInAssetFullName": "Customer",
+        "termGroupsInAssetName": "Customer",
+        "termGroupsInAssetType": [
+         {
+          "termGroupsInAssetTypeId": "00000000-0000-0000-0000-000000011001",
+          "termGroupsInAssetTypeName": "Business Term"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "termCategoryOut": [
+     {
+      "termCategoryOutAsset": [
+       {
+        "termCategoryOutAssetId": "a3000000-0000-4000-8000-000000000001",
+        "termCategoryOutAssetFullName": "Personal Data",
+        "termCategoryOutAssetName": "Personal Data",
+        "termCategoryOutAssetType": [
+         {
+          "termCategoryOutAssetTypeId": "00000000-0000-0000-0000-000000031109",
+          "termCategoryOutAssetTypeName": "Data Category"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "termId": "a1000000-0000-4000-8000-000000000005",
+    "termFullName": "Order",
+    "termName": "Order",
+    "termType": [
+     {
+      "termTypeId": "00000000-0000-0000-0000-000000011001",
+      "termTypeName": "Business Term"
+     }
+    ],
+    "termStatus": [
+     {
+      "termStatusName": "Accepted"
+     }
+    ],
+    "termDomain": [
+     {
+      "termDomainId": "d0000000-0000-4000-8000-000000000001",
+      "termDomainName": "Sales Glossary",
+      "termCommunity": [
+       {
+        "termCommunityId": "c0000000-0000-4000-8000-000000000002"
+       }
+      ]
+     }
+    ],
+    "termTag": [
+     {}
+    ],
+    "termResp": [
+     {
+      "termRespUser": [
+       {
+        "termRespUserId": "e0000000-0000-4000-8000-000000000002",
+        "termRespUserFirstName": "Sam",
+        "termRespUserLastName": "Ortiz",
+        "termRespUserEmail": "sam.ortiz@example.com"
+       }
+      ],
+      "termRespGroup": [
+       {}
+      ],
+      "termRespRole": [
+       {
+        "termRespRoleName": "Owner"
+       }
+      ]
+     }
+    ],
+    "termDefinition": [
+     {
+      "termDefinitionValue": "A confirmed request by a customer to buy one or more products."
+     }
+    ],
+    "termRelatedIn": [
+     {
+      "termRelatedInAsset": [
+       {
+        "termRelatedInAssetId": "a1000000-0000-4000-8000-000000000001",
+        "termRelatedInAssetFullName": "Customer",
+        "termRelatedInAssetName": "Customer",
+        "termRelatedInAssetType": [
+         {
+          "termRelatedInAssetTypeId": "00000000-0000-0000-0000-000000011001",
+          "termRelatedInAssetTypeName": "Business Term"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "termRelatedOut": [
+     {
+      "termRelatedOutAsset": [
+       {
+        "termRelatedOutAssetId": "a1000000-0000-4000-8000-000000000008",
+        "termRelatedOutAssetFullName": "Gross Revenue",
+        "termRelatedOutAssetName": "Gross Revenue",
+        "termRelatedOutAssetType": [
+         {
+          "termRelatedOutAssetTypeId": "00000000-0000-0000-0000-000000011001",
+          "termRelatedOutAssetTypeName": "Business Term"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "termId": "a1000000-0000-4000-8000-000000000006",
+    "termFullName": "Customer Lifetime Value",
+    "termName": "Customer Lifetime Value",
+    "termType": [
+     {
+      "termTypeId": "00000000-0000-0000-0000-000000011001",
+      "termTypeName": "Business Term"
+     }
+    ],
+    "termStatus": [
+     {
+      "termStatusName": "Accepted"
+     }
+    ],
+    "termDomain": [
+     {
+      "termDomainId": "d0000000-0000-4000-8000-000000000001",
+      "termDomainName": "Sales Glossary",
+      "termCommunity": [
+       {
+        "termCommunityId": "c0000000-0000-4000-8000-000000000002"
+       }
+      ]
+     }
+    ],
+    "termTag": [
+     {}
+    ],
+    "termResp": [
+     {}
+    ],
+    "termDefinition": [
+     {
+      "termDefinitionValue": "<p>The total net revenue expected from a customer over the whole relationship.</p>"
+     }
+    ],
+    "termAcronymOut": [
+     {
+      "termAcronymOutAsset": [
+       {
+        "termAcronymOutAssetId": "a1000000-0000-4000-8000-000000000007",
+        "termAcronymOutAssetFullName": "CLV",
+        "termAcronymOutAssetName": "CLV",
+        "termAcronymOutAssetType": [
+         {
+          "termAcronymOutAssetTypeId": "0a0a0a0a-0000-4000-8000-000000000001",
+          "termAcronymOutAssetTypeName": "Acronym"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "termRelatedOut": [
+     {
+      "termRelatedOutAsset": [
+       {
+        "termRelatedOutAssetId": "a1000000-0000-4000-8000-000000000009",
+        "termRelatedOutAssetFullName": "Net Revenue",
+        "termRelatedOutAssetName": "Net Revenue",
+        "termRelatedOutAssetType": [
+         {
+          "termRelatedOutAssetTypeId": "00000000-0000-0000-0000-000000011001",
+          "termRelatedOutAssetTypeName": "Business Term"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "termId": "a1000000-0000-4000-8000-000000000007",
+    "termFullName": "CLV",
+    "termName": "CLV",
+    "termType": [
+     {
+      "termTypeId": "0a0a0a0a-0000-4000-8000-000000000001",
+      "termTypeName": "Acronym"
+     }
+    ],
+    "termStatus": [
+     {
+      "termStatusName": "Accepted"
+     }
+    ],
+    "termDomain": [
+     {
+      "termDomainId": "d0000000-0000-4000-8000-000000000001",
+      "termDomainName": "Sales Glossary",
+      "termCommunity": [
+       {
+        "termCommunityId": "c0000000-0000-4000-8000-000000000002"
+       }
+      ]
+     }
+    ],
+    "termTag": [
+     {}
+    ],
+    "termResp": [
+     {}
+    ]
+   },
+   {
+    "termId": "a1000000-0000-4000-8000-000000000008",
+    "termFullName": "Gross Revenue",
+    "termName": "Gross Revenue",
+    "termType": [
+     {
+      "termTypeId": "00000000-0000-0000-0000-000000011001",
+      "termTypeName": "Business Term"
+     }
+    ],
+    "termStatus": [
+     {
+      "termStatusName": "Obsolete"
+     }
+    ],
+    "termDomain": [
+     {
+      "termDomainId": "d0000000-0000-4000-8000-000000000001",
+      "termDomainName": "Sales Glossary",
+      "termCommunity": [
+       {
+        "termCommunityId": "c0000000-0000-4000-8000-000000000002"
+       }
+      ]
+     }
+    ],
+    "termTag": [
+     {}
+    ],
+    "termResp": [
+     {}
+    ],
+    "termDefinition": [
+     {
+      "termDefinitionValue": "Income from sales before deductions."
+     }
+    ],
+    "termRelatedIn": [
+     {
+      "termRelatedInAsset": [
+       {
+        "termRelatedInAssetId": "a1000000-0000-4000-8000-000000000005",
+        "termRelatedInAssetFullName": "Order",
+        "termRelatedInAssetName": "Order",
+        "termRelatedInAssetType": [
+         {
+          "termRelatedInAssetTypeId": "00000000-0000-0000-0000-000000011001",
+          "termRelatedInAssetTypeName": "Business Term"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "termGroupsOut": [
+     {
+      "termGroupsOutAsset": [
+       {
+        "termGroupsOutAssetId": "a1000000-0000-4000-8000-000000000009",
+        "termGroupsOutAssetFullName": "Net Revenue",
+        "termGroupsOutAssetName": "Net Revenue",
+        "termGroupsOutAssetType": [
+         {
+          "termGroupsOutAssetTypeId": "00000000-0000-0000-0000-000000011001",
+          "termGroupsOutAssetTypeName": "Business Term"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "termId": "a1000000-0000-4000-8000-000000000009",
+    "termFullName": "Net Revenue",
+    "termName": "Net Revenue",
+    "termType": [
+     {
+      "termTypeId": "00000000-0000-0000-0000-000000011001",
+      "termTypeName": "Business Term"
+     }
+    ],
+    "termStatus": [
+     {
+      "termStatusName": "Accepted"
+     }
+    ],
+    "termDomain": [
+     {
+      "termDomainId": "d0000000-0000-4000-8000-000000000001",
+      "termDomainName": "Sales Glossary",
+      "termCommunity": [
+       {
+        "termCommunityId": "c0000000-0000-4000-8000-000000000002"
+       }
+      ]
+     }
+    ],
+    "termTag": [
+     {}
+    ],
+    "termResp": [
+     {}
+    ],
+    "termDefinition": [
+     {
+      "termDefinitionValue": "<p>Gross revenue minus:</p><ul><li>returns</li><li>discounts</li><li>sales taxes</li></ul><p>See <a href=\"https://intranet.example.com/finance/revenue\">the finance handbook</a>.</p>"
+     }
+    ],
+    "termGroupsIn": [
+     {
+      "termGroupsInAsset": [
+       {
+        "termGroupsInAssetId": "a1000000-0000-4000-8000-000000000008",
+        "termGroupsInAssetFullName": "Gross Revenue",
+        "termGroupsInAssetName": "Gross Revenue",
+        "termGroupsInAssetType": [
+         {
+          "termGroupsInAssetTypeId": "00000000-0000-0000-0000-000000011001",
+          "termGroupsInAssetTypeName": "Business Term"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "termRelatedIn": [
+     {
+      "termRelatedInAsset": [
+       {
+        "termRelatedInAssetId": "a1000000-0000-4000-8000-000000000006",
+        "termRelatedInAssetFullName": "Customer Lifetime Value",
+        "termRelatedInAssetName": "Customer Lifetime Value",
+        "termRelatedInAssetType": [
+         {
+          "termRelatedInAssetTypeId": "00000000-0000-0000-0000-000000011001",
+          "termRelatedInAssetTypeName": "Business Term"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "termId": "a1000000-0000-4000-8000-000000000010",
+    "termFullName": "Account",
+    "termName": "Account",
+    "termType": [
+     {
+      "termTypeId": "00000000-0000-0000-0000-000000011001",
+      "termTypeName": "Business Term"
+     }
+    ],
+    "termDomain": [
+     {
+      "termDomainId": "d0000000-0000-4000-8000-000000000001",
+      "termDomainName": "Sales Glossary",
+      "termCommunity": [
+       {
+        "termCommunityId": "c0000000-0000-4000-8000-000000000002"
+       }
+      ]
+     }
+    ],
+    "termTag": [
+     {}
+    ],
+    "termResp": [
+     {}
+    ],
+    "termDescription": [
+     {
+      "termDescriptionValue": "The customer master record in the CRM."
+     }
+    ],
+    "TermStatus": [
+     {
+      "termStatusName": "Candidate"
+     }
+    ]
+   }
+  ]
+ }
+}
