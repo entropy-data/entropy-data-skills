@@ -137,6 +137,6 @@ If `export dir` is not permitted for the API key, fall back to paged `list` call
 | Governance | `policies`, `classifications`, `definitions`, `certifications`, `tags`, `semantics …` |
 | Organization | `teams`, `organization get`, `organization members`, `sourcesystems`, `settings dataproduct-types get` |
 | Import | `assets list --source --type --query --tag --integration` (find assets), `dataproducts import-from-assets --dry-run` (check), `dataproducts import-from-assets` (write), see the `dataproduct-from-assets` skill |
-| Bulk | `export dir` (read), `apply dir --dry-run` (check), `apply dir` (write), see the `catalog-migration` skill |
+| Bulk | `export dir` (read), `apply dir --dry-run` (check), `apply dir` (write), see the `collibra-migration` skill |
 
 Run `entropy-data <group> --help` for exact options.

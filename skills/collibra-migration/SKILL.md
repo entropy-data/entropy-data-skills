@@ -1,9 +1,9 @@
 ---
-name: catalog-migration
+name: collibra-migration
 description: "Governance leads and data platform owners. Migrates a data catalog to Entropy Data, starting with Collibra: takes stock of the source (business glossary, communities and owners, policies, classifications, data quality rules, marketplace items) and writes a migration plan; converts glossary, owners, policies, and classifications by script, one to one; drafts one data product and one data contract per marketplace item for the owners to review; and writes everything as YAML that is checked with a dry run and applied only after confirmation, with the glossary in a new namespace or on a branch of an existing one for review. Use when someone wants to move from Collibra to Entropy Data, assess a Collibra instance before a migration, or bring a Collibra glossary, policies, or data products into Entropy Data."
 ---
 
-# Catalog Migration
+# Collibra Migration
 
 **Persona:** governance lead, data platform owner, migration project lead
 **Trigger:** a decision to move from Collibra (other catalogs later), or an assessment before that decision

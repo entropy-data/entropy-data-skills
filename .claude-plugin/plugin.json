@@ -1,7 +1,7 @@
 {
   "name": "entropy-data-skills",
-  "version": "0.3.1",
-  "description": "Ready-made analyses for Entropy Data: governance landscape report, governance incident triage, data usage monitor, unmanaged data, semantic namespace review, Insights dashboards and custom metrics, duplicate data products, PII exposure, access review, data product health, contract change review, test failure root cause, data discovery, data products from assets, and catalog migration from Collibra.",
+  "version": "0.3.2",
+  "description": "Ready-made analyses for Entropy Data: governance landscape report, governance incident triage, data usage monitor, unmanaged data, semantic namespace review, Insights dashboards and custom metrics, duplicate data products, PII exposure, access review, data product health, contract change review, test failure root cause, data discovery, data products from assets, and Collibra migration.",
   "author": {
     "name": "Entropy Data",
     "url": "https://entropy-data.com"

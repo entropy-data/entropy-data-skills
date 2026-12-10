@@ -2,8 +2,8 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "entropy-data-skills",
   "displayName": "Entropy Data Skills",
-  "version": "0.3.1",
-  "description": "Ready-made analyses for Entropy Data: governance reports, data product health briefings, contract change reviews, data discovery, and catalog migration from Collibra. Read-only by default.",
+  "version": "0.3.2",
+  "description": "Ready-made analyses for Entropy Data: governance reports, data product health briefings, contract change reviews, data discovery, and Collibra migration. Read-only by default.",
   "suggestedPrompts": [
     "Create the governance landscape report for our organization.",
     "Do we have duplicate data products?",

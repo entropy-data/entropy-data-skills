@@ -29,7 +29,6 @@ Each skill is one outcome for one persona: a governance landscape report, a dupl
 | **[Semantic Namespace Review](skills/semantic-namespace-review/SKILL.md)** | on demand, quarterly | Proposed improvements to a business ontology (duplicates, descriptions, relationships, missing concepts), put on a namespace branch to review visually in the Entropy Data UI. |
 | **[Unmanaged Data Finder](skills/unmanaged-data-finder/SKILL.md)** | monthly | How much of the imported data estate data products actually govern, ranked ungoverned sensitive tables, broken asset references, and stale imports. |
 | **[Insights Dashboards and Custom Metrics](skills/insights-dashboards/SKILL.md)** | on demand | Custom metrics in a semantic model and a dashboard that shows them, with the chart types and options of Insights, validated and saved after you confirm. Uses the Insights v2 preview and its API (`ENTROPY_DATA_API_KEY` and `ENTROPY_DATA_HOST` in the environment). |
-| **[Catalog Migration](skills/catalog-migration/SKILL.md)** | once, when moving from Collibra | An assessment and migration plan; glossary, owners, policies, and classifications converted by script, one to one; a draft data product and data contract per marketplace item for owners to review; all as YAML, checked with a dry run and written after you confirm, with the glossary in a new namespace or on a branch of an existing one. Reads Collibra with credentials from environment variables (`COLLIBRA_URL` and a token, OAuth client, or user). |
 
 ### Data Product Owners
 
@@ -45,6 +44,12 @@ Each skill is one outcome for one persona: a governance landscape report, a dupl
 | **[Data Discovery and Fitness Check](skills/data-discovery/SKILL.md)** | at the start of a new data product or analysis | A ranked shortlist of data products for your use case with a fitness verdict, the gaps, and how to get access. |
 | **[Test Failure Root Cause Analysis](skills/test-failure-root-cause/SKILL.md)** | when a contract test fails | Ranked root cause hypotheses, blast radius, and a suggested fix. |
 | **[Data Products from Assets](skills/dataproduct-from-assets/SKILL.md)** | after connecting a data platform, or for ungoverned tables | A reviewed plan of which schemas, tables, and Power BI artifacts become which data product, checked with dry runs, and after you confirm, draft data products with data contracts built from the assets' columns. |
+
+### Migration
+
+| Skill | Trigger | What you get |
+|---|---|---|
+| **[Collibra Migration](skills/collibra-migration/SKILL.md)** | once, when moving from Collibra | An assessment and migration plan; glossary, owners, policies, and classifications converted by script, one to one; a draft data product and data contract per marketplace item for owners to review; all as YAML, checked with a dry run and written after you confirm, with the glossary in a new namespace or on a branch of an existing one. Reads Collibra with credentials from environment variables (`COLLIBRA_URL` and a token, OAuth client, or user). |
 
 ### Core
 
